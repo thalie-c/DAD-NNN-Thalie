@@ -1,0 +1,4611 @@
+<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796031943 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3455 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 605.3469109313445
+  ZOOM 0.81440904561899 0 0
+  VZOOMEX 6 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 1
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE "/Users/creusetemery/Documents/esad/2026-2027/vr/nnnBasevoitureloop.mp3"
+  RENDER_FMT 0 2 44100
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    bDNwbYAAAAAAAAAAAgAAAP////8EAAAAgAAAAAAAAAA=
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 1023.2812095495873
+  SELECTION2 0 1023.2812095495873
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 0.72459208542817 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {51D4E5D5-8C22-4646-9F47-AAE954CE86C6}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {D40A3542-D5A7-7243-AE26-9A6272F9D6E1}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1
+  RULERLANE 2 8 "" 0 -1
+  <PROJBAY
+  >
+  <TRACK {76E8FBC6-653C-2145-8913-45FC1B64542C}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.66233281984381 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {76E8FBC6-653C-2145-8913-45FC1B64542C}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 47.14324294328076
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 4.42657867384648 0 1 0 0 0
+      FADEOUT 1 27.4512199553471 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9084C51B-20D1-F842-8D5C-C255EB3A1B49}
+      IID 230
+      NAME 49656682-stormy-urban-soundscape-light-rain-distant-thunder-cars-passing-353727.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6737CB81-FD96-1D4A-A64D-85023C24E915}
+      <SOURCE MP3
+        FILE "Media/49656682-stormy-urban-soundscape-light-rain-distant-thunder-cars-passing-353727.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/49656682-stormy-urban-soundscape-light-rain-distant-thunder-cars-passing-353727.mp3
+      >
+    >
+  >
+  <TRACK {234AD078-313C-1D49-8475-96A39B5A5CE7}
+    NAME freesound_community-thunderstorm-25054
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.87344585732757 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {234AD078-313C-1D49-8475-96A39B5A5CE7}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 32.51258134019363
+      SNAPOFFS 0
+      LENGTH 990.76862820939368
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 19.50754880411618 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1ED5DE64-9CD0-9B46-8931-119213C40FFE}
+      IID 232
+      NAME freesound_community-thunderstorm-25054.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8BF6B6EE-6BA8-D44C-900F-FDD3BA710CDB}
+      <SOURCE MP3
+        FILE "Media/freesound_community-thunderstorm-25054.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-thunderstorm-25054.mp3
+      >
+    >
+  >
+  <TRACK {2C2A12CD-5699-C043-86B4-C84FCDF79BB9}
+    NAME freesound_community-windscreen-wipers-30740
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1.13940545653072 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2C2A12CD-5699-C043-86B4-C84FCDF79BB9}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 1.80226200274529
+      SNAPOFFS 0
+      LENGTH 2.59297916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E7997DD4-C381-D94C-989E-D567F0585634}
+      IID 274
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {99E670C8-4867-804A-8958-8AB2E17286BC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 7.43642680254611
+      SNAPOFFS 0
+      LENGTH 2.59297916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {35D6CB03-1F48-B74D-8FDC-D479DE4F7838}
+      IID 275
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1A2E8533-EC5A-C44F-A4DC-E01CDAD52BA7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 13.42272690233443
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B7E91B00-3B27-7B42-BDB0-CF133AD059FD}
+      IID 276
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2A448532-3E1F-644F-8EA1-F01E14304CA9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 19.40902700212273
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DC0BE192-A923-684C-B4DD-A9E1135D69AA}
+      IID 277
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {65EB1E3E-1931-2A43-A25D-4BF68C911D2A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 25.04319180192357
+      SNAPOFFS 0
+      LENGTH 2.59297916666673
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1316BC43-4BC5-224B-A584-4F904254E8B4}
+      IID 278
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D53EA387-8B37-B541-AA39-884C87B86CA1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 30.67735660172434
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F5A94E2C-3116-F04C-8E1A-5F2DE2B08411}
+      IID 279
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {86CB6E82-22CE-3642-B81D-A48A911792D8}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 36.66365670151269
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2D06B84F-9F41-2E4F-9E43-FC410B4DB0AE}
+      IID 280
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9A4CC1DC-6644-104F-8E2C-22AE1A4A8D36}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 42.64995680130106
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3822D72A-9DE7-BF43-A59E-234D6A16760F}
+      IID 281
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {489693F5-29AD-F541-B634-49A23EBF8C11}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 48.63625690108925
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {FFD6B142-7FBF-A04C-8D3D-BC75BD15712F}
+      IID 282
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {AC6C9199-E229-6348-AA61-C7B9D5EDE355}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 54.27042170089025
+      SNAPOFFS 0
+      LENGTH 2.59297916666645
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F96047B6-0273-204C-96EE-873FE13F178B}
+      IID 283
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6761C14D-7D8F-774F-85E1-FD08CE9D4E81}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 60.25672180067853
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3A53F539-BEC7-5443-8C4F-B6EF02F485B3}
+      IID 284
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {99FF5F8F-116F-F549-9016-8285C5CBDF6B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 66.24302190046684
+      SNAPOFFS 0
+      LENGTH 2.59297916666677
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6F12B419-49A3-7449-B6CB-4C98EE1C7522}
+      IID 285
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {4379CCFE-05AE-2342-824E-5D2E7FCA5BE1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 72.22932200025492
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F2387D2F-7330-6F48-89C5-E0ADFEA3AA6C}
+      IID 286
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8AC0EE56-966C-8440-A2CE-BCB4D9EC2C67}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 77.86348680005612
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BE35B39C-238B-3B44-953F-4D530186655D}
+      IID 287
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {DF9A3974-336C-9442-B4DC-3C45BF4A370F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 83.84978689984446
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F93FDEC2-5621-CE46-B493-41D065120EDC}
+      IID 288
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E3BB28D4-E3B3-5F4A-8C0F-40FAA363DFCC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 89.83608699963257
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DE16D4A1-67C6-944C-A7FA-3178835C95E7}
+      IID 289
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F7FDFF8B-4EFC-BB49-87D4-C25401D5B5E4}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 96.17452239940822
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9243019B-4CF9-9C47-8D2A-8F77FD5D3BDB}
+      IID 290
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E25126E1-7263-304B-B3D4-4A3A93580B69}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 101.80868719920942
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DEC672E0-734E-B845-899B-72CE6E9390BB}
+      IID 291
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7683673D-49B2-1A4A-9F6F-683D93EF5BA3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 107.79498729899775
+      SNAPOFFS 0
+      LENGTH 2.59297916666623
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {163BA8EE-BE13-CA45-AE2A-08B5A550F875}
+      IID 292
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {926CDD82-2474-0646-8084-AF38CF53D506}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 113.78128739878618
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B2DCFBC1-AE7A-484D-B2C9-6F8DABCCEE3C}
+      IID 293
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {41ECC4D8-A4D7-EC4F-8F61-34738C89E751}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 119.41545219858712
+      SNAPOFFS 0
+      LENGTH 2.59297916666657
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A36ED00A-A673-424E-9DBC-0E791DBCA64C}
+      IID 294
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {BF5D21B8-2CDA-114E-8258-AAAE95AE92D7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 125.04961699838778
+      SNAPOFFS 0
+      LENGTH 2.59297916666671
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E3845A86-0AD9-6544-A831-A2538A2814C6}
+      IID 295
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {01287956-EC0B-0F4F-A084-512B3938BE06}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 131.03591709817613
+      SNAPOFFS 0
+      LENGTH 2.59297916666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {88F96BE8-3777-7D4D-A448-0C3CB5CCF044}
+      IID 296
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {713BD4B8-A07F-774D-BD7B-033136AB5988}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 137.02221719796424
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {054115D4-4B42-CE42-8DC5-665048BC8B17}
+      IID 297
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {774F3645-2573-5F45-B6F9-BC082782E40D}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 142.65638199776561
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {016FD8A6-B65D-4D41-968C-3C3D668D816C}
+      IID 298
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {39EDFD7F-2795-444E-87B3-9F58357FEBAD}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 148.29054679756584
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {177D11D8-B8B5-7249-94E4-1436F345E5FD}
+      IID 299
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {695D11B2-ACB7-1E4F-8BEB-23BC615547C8}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 154.27684689735426
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E6AA58A1-3F7F-4E42-AAFB-B8E702699F86}
+      IID 300
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {993231FA-ED6B-504B-9018-B4EF7C5B6686}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 160.2631469971426
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AE2B4C30-4550-B84A-A80D-403767796236}
+      IID 301
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2965D21F-76A5-EF42-BD8F-6BC0732C4833}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 166.24944709693082
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {71A4983D-E672-0D4C-BDB5-612D2A720F24}
+      IID 302
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7F5D4D1F-EFD1-E84F-A080-F6A3DC31542E}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 171.88361189673222
+      SNAPOFFS 0
+      LENGTH 2.59297916666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D8213A2E-95BB-EF4B-882B-D70FC0D063EA}
+      IID 303
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {12BA37DD-ACE0-DE44-B860-A0ACCADF0CF9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 177.86991199652064
+      SNAPOFFS 0
+      LENGTH 2.5929791666664
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F52EDA72-B75F-7641-90DA-3108D7BD8103}
+      IID 304
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8B54C8DF-384F-1E48-8241-058843E27EA8}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 183.85621209630835
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {669A7C0F-3BFF-4B4D-A640-FAD1F01FC11D}
+      IID 305
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3D9C6F1F-AF9F-9541-959E-1CFF64B8C0CB}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 189.84251219609658
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6E52187F-5F0C-F643-9D45-7E6FA275CE54}
+      IID 306
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F2947634-434A-DB49-8445-C1AE300ADB69}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 195.47667699589786
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E19FB9EC-61A1-934F-BF39-230F801A6706}
+      IID 307
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {97CFF255-3A6C-EE49-823F-AC3BBB65E961}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 201.462977095686
+      SNAPOFFS 0
+      LENGTH 2.5929791666664
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AE976E18-700C-3E45-A161-C130966BE821}
+      IID 308
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C6998A6B-9113-864B-80A6-18385793F022}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 207.44927719547422
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C0AC25C8-6E9C-404A-B611-FC69D10A4768}
+      IID 309
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0CCB3C37-E423-724F-9A1B-50B577838B64}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 213.78771259524976
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {123CAE9B-99C8-974F-B638-725BFFF31318}
+      IID 310
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CE0C501A-D50E-DE45-81F6-D7A74977682A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 219.42187739505127
+      SNAPOFFS 0
+      LENGTH 2.59297916666603
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {88D75DCA-C548-B84C-BFA6-127AD6C1FDD1}
+      IID 311
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B228F21B-3DB4-DB40-B269-B38B045A54AF}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 225.40817749483929
+      SNAPOFFS 0
+      LENGTH 2.5929791666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {EC7AA08C-F394-B14A-8895-B209BFDA06D3}
+      IID 312
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A4D18CCC-8D73-8F45-B13E-0B6DC44E49CF}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 231.39447759462772
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {18B65994-4471-7D43-99AE-B327FFD86146}
+      IID 313
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B770D67A-9A84-0C42-9D3F-32124084072B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 236.98705689162088
+      SNAPOFFS 0
+      LENGTH 2.59297916666668
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7C9DD5E6-426F-3047-9F06-957CC63D07FC}
+      IID 234
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {746F26B9-4922-7444-B274-988943F42932}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 242.62122169142168
+      SNAPOFFS 0
+      LENGTH 2.59297916666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {31C2D8E7-4789-2743-AE26-30461BEC146D}
+      IID 235
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9A1E7964-2796-5C48-A6F7-B1B22B522F87}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 248.60752179121002
+      SNAPOFFS 0
+      LENGTH 2.59297916666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0ABF5274-590A-324B-8094-2F18E323CFEA}
+      IID 234
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F5627692-13F9-474C-B54B-DFA96F97E18A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 254.59382189099836
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2E8081CC-EA2A-6445-ABF0-F014F09A7C77}
+      IID 235
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EB025334-5405-1E4A-A8C9-95FDA2D5A656}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 260.22798669079913
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0BBB6273-A81E-D74D-93C7-F2F4C67BB116}
+      IID 238
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {122BC6F6-EAFA-C048-9993-EB9545B8295F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 265.86215149059996
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6527E412-B247-724B-B22C-145BF7951B73}
+      IID 239
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {10CF630D-EC85-C34F-85CD-BCC07A45F89A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 271.84845159038832
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2B8DB712-DB70-0D45-8446-854308A611E0}
+      IID 240
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B6374EBE-2768-D642-A907-6D701D7EAC72}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 277.83475169017663
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3B11E70A-D3BC-2D45-BBC3-1AE8B0F66BAD}
+      IID 241
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8E994330-BCE8-6348-BE42-CAE91421A263}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 283.82105178996488
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D89C080B-3A55-6244-BE9E-791BD0793A61}
+      IID 242
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {44A89731-86CA-074A-93FF-7538A3846773}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 289.45521658976588
+      SNAPOFFS 0
+      LENGTH 2.59297916666645
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F35B8E87-E15D-9D43-AEF6-E3AB16BBC631}
+      IID 243
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {850ED62B-3C58-724B-98B5-620B9AB58FD9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 295.44151668955413
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DE661372-198B-5C47-8E16-2164F0D9097E}
+      IID 244
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {71A7E750-E643-AE41-A23A-F49A44A75FC2}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 301.42781678934244
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {53C07E2B-EB15-924E-921C-F39B1E997B20}
+      IID 245
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {316AD1BF-A0B9-E341-8F40-A5F55C029315}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 307.41411688913053
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1E047E7F-75E7-5444-B415-1CCE1154D2BE}
+      IID 246
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1C13AAA2-6815-4C45-BC39-A1A23338444F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 313.04828168893175
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {096FD23D-32B2-AE45-960C-4E10A8261F68}
+      IID 247
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8EFA8BE0-3378-464E-BE39-F7C4B544625E}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 319.03458178872
+      SNAPOFFS 0
+      LENGTH 2.59297916666645
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0FEFE3AC-7709-FA44-8965-D8F7E90A6E1E}
+      IID 248
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EE897AAB-9FCE-D249-9813-7EB9FDF32324}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 325.02088188850826
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {84C2B413-48F7-9A4D-BC96-F205DD99102E}
+      IID 249
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C9C2A2AA-DADE-1449-B0E7-973442909F7D}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 331.35931728828388
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E899945B-1570-CB4C-84C0-D98F254CD4F5}
+      IID 250
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C15E66FB-8B5A-5B47-B5DF-544B9EBA0D31}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 336.9934820880851
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {09DA16BB-AC06-1446-8B3C-EC7BCBEF4295}
+      IID 251
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D38857A2-B954-A14D-BD25-BDB6673DA679}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 342.97978218787324
+      SNAPOFFS 0
+      LENGTH 2.59297916666623
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A9D74AFF-B764-B94E-8DCC-F0983AE16D76}
+      IID 252
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {5DFA9986-22F8-5448-AC6A-40883BC2ABA3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 348.96608228766166
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9F2D877C-F884-DD44-A2AE-6F8590544105}
+      IID 253
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {02C6B121-BABC-7F41-A2E9-6D3BA950756A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 354.60024708746255
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {98057698-732D-9A4D-80FD-C05029767D64}
+      IID 254
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {95146056-5E38-7541-B4FF-D58BEAAACC2F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 360.23441188726343
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A902DFF0-7306-9F42-A6DA-A9CC4E5E248E}
+      IID 255
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C4EB1987-1F95-324B-AD1C-D6A499D3A655}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 366.22071198705174
+      SNAPOFFS 0
+      LENGTH 2.59297916666657
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F5523CB5-8337-1943-9BAE-343BE5839F5F}
+      IID 256
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B7AE08F4-1D64-2747-A64A-4E1B0633C256}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 372.20701208684
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2243761C-3FA9-F342-9B17-4D9C6291B7CB}
+      IID 257
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CE3E40B2-1094-A241-AAFB-D96DA6B99A70}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 377.84117688664122
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {25F5D936-BB17-BE4C-A8B7-653E5D5F5AB1}
+      IID 258
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EF86AC09-99B9-E946-A01E-F20563751CD7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 383.47534168644148
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2EA2C76C-CF14-3C44-861D-6C0054F601B0}
+      IID 259
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1260B9F1-079A-5849-BAA8-B360676FAE7F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 389.4616417862299
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {FAC992F5-693D-E443-9526-BEACC74CC083}
+      IID 260
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E521790D-8F36-7841-963A-4AF2C5055445}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 395.44794188601821
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E84B6E7F-DC2D-8740-83D1-E9B7A29FFD02}
+      IID 261
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {420ED007-0F39-7B47-BA24-586D715C4F05}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 401.43424198580647
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DB71F33F-EF05-1949-9BA7-C99978862FA1}
+      IID 262
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C86002C8-55EF-F246-A68B-84C91388175F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 407.06840678560769
+      SNAPOFFS 0
+      LENGTH 2.59297916666657
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5CA70682-FD52-284A-B953-9E1C33B757CE}
+      IID 263
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E7A6C27D-FCDB-6547-82AE-8D447A4C9BB3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 413.05470688539612
+      SNAPOFFS 0
+      LENGTH 2.5929791666664
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BDB996E4-ADA0-1440-862F-AAFED23211FE}
+      IID 264
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A1D93934-F926-6C45-A36F-A3CD907827F9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 419.04100698518391
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3B9F89CC-1F8D-1846-ABE3-09252577FA25}
+      IID 265
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EB3357E6-756B-C24A-BA17-DA9C46F73BBC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 425.02730708497216
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B39D295B-9A31-784C-A0BC-C6887784E3C4}
+      IID 266
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F521876C-56CC-A54F-A2AD-EBF33AC19173}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 430.66147188477339
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DEE56432-FDA9-F843-BA89-BD436C3E61E0}
+      IID 267
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B000FDF8-F0EC-4947-A2C8-597FDA19831B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 436.64777198456164
+      SNAPOFFS 0
+      LENGTH 2.59297916666645
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {8845D513-DEEF-AD40-8A81-A0B38F0079DA}
+      IID 268
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9AC4AB8D-7231-004B-9912-CAC5F1002C02}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 442.63407208434995
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {056D8CE6-D0C2-8549-BB08-0E52693F91E1}
+      IID 269
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {29F1817B-D16B-2E44-95BE-8A2474455379}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 448.9725074841254
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CBC9B3EB-8DCC-1745-9D01-4D6867CB71FB}
+      IID 270
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {DF64BE25-BDA1-F749-8883-9F984ECA1C92}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 454.60667228392691
+      SNAPOFFS 0
+      LENGTH 2.592979166666
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6DD9314D-34E9-EF4F-A000-2C90D390C34F}
+      IID 271
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8FED9E7F-B2D5-7E48-B8F1-C573910546C9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 460.59297238371488
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0104A8DF-8F4E-C649-A352-CD70F18B9236}
+      IID 272
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {243F45AA-2A39-4340-918B-AE5B0496B452}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 466.5792724835033
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A6A83AC9-CFFD-2E43-965C-1EFE3C1FA97D}
+      IID 273
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6E8BB745-43FB-9E46-8EDB-35F937B81D55}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 472.29775669955762
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D8636635-16D7-F849-8855-31FFE5FCDC29}
+      IID 314
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6F5EA419-1C7F-A143-B558-7C0324D3AA02}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 477.93192149935857
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B7AFD07F-5A78-924F-A1DE-8C1E174269BA}
+      IID 315
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {DFFECAA3-B70E-B949-A938-E964B0E722BD}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 483.91822159914676
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9D63A715-7D8B-0847-B3A0-DE468E4BA335}
+      IID 316
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {79AADCDE-22B4-314B-9BE7-BC534B106DD3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 489.90452169893518
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6040244E-7027-8E4F-9D5C-D6923AD8FCED}
+      IID 317
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6D660DD2-3A6C-5A4C-A88E-F0E4058380FD}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 495.5386864987359
+      SNAPOFFS 0
+      LENGTH 2.59297916666668
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0ACBC801-4A11-9E41-B9DE-84F792958C3D}
+      IID 318
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CCD7A1DC-1E47-1347-A08F-BD837E932E0C}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 501.17285129853695
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {38B1676B-6A24-1248-922D-5DF241D4E5D2}
+      IID 319
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {30AED8E6-8AE0-5B42-8859-3E105BB0BB2A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 507.15915139832504
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {942F81C8-99D1-7445-B1C2-BF08EDD7F201}
+      IID 320
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0EA1A8A6-702B-3D49-A73F-00C1F2604FD3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 513.1454514981134
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C1467797-1335-C04D-A710-F8E63C41318E}
+      IID 321
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1C2F0091-BDEE-0F4B-89C8-E62E19112FDC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 519.13175159790171
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9E4BA321-A991-DC4C-9A83-F3D95EADC4D5}
+      IID 322
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F626B7C0-1332-A143-B5BB-5ED620E2CA2C}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 524.76591639770243
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B20FF94A-4B14-5049-9EE7-F613C95E17BE}
+      IID 323
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1761483B-08E8-E44C-8F54-0316140CE657}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 530.75221649749108
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C1F6F2B5-40CD-D54B-AC39-89BEFEB30F94}
+      IID 324
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {379A2D2F-26EC-CD42-A203-65B15FF155D0}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 536.73851659727927
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D03B5300-89CE-EE4D-856E-594B26F42B3C}
+      IID 325
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9A2748E9-F784-C84C-B76F-4FDE4371510D}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 542.72481669706747
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F8BCA0EC-3529-DB41-BFFB-10BA289A3F97}
+      IID 326
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {4BD70D3C-4A0D-4B4B-93BE-1939B069A4EC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 548.35898149686841
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2BB99C95-3FC2-5D45-8616-13A68F9161A4}
+      IID 327
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EF99B3AB-E622-EE4D-88DA-006A8184880E}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 554.34528159665672
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {72678D9B-E889-684D-BE76-F675666026DB}
+      IID 328
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A75BB39A-2D97-3548-989A-CCFF3DC3D194}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 560.33158169644491
+      SNAPOFFS 0
+      LENGTH 2.5929791666664
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {99837816-0201-5E47-92B6-5E5BF3525532}
+      IID 329
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {18D89FCC-DF8E-194C-B54A-D3E781C2D524}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 566.67001709622059
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A1E96F4A-C034-E84F-9AA4-3FB0EEFE34F4}
+      IID 330
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E247FEA2-7138-4D4B-95A0-5BF1A437EA02}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 572.30418189602176
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F3B4681A-7756-314D-8569-95497EA5805C}
+      IID 331
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7DDBAF49-0409-E54F-BD47-D98026391C19}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 578.29048199581018
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {8ED32819-9A61-4E48-9A7D-BD17FF17668B}
+      IID 332
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {787395B6-0CB4-9D49-93DF-36A21A23DBD1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 584.27678209559861
+      SNAPOFFS 0
+      LENGTH 2.5929791666664
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2E63108F-A8E5-5C47-BC81-497ACEC38C08}
+      IID 333
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0C8F1DCF-F9CA-4B46-BE9D-41E8AA8FD4CF}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 589.91094689539955
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {EFEB1ADE-FDEA-D843-B2C9-143229B488B4}
+      IID 334
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7F862D1E-26FC-F145-A823-DFB61142FD1B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 595.54511169520003
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CD00E10B-0124-1D4B-8701-111B98E12F90}
+      IID 335
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C42517B9-97EB-BB4D-9146-14169E8BFA93}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 601.53141179498857
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {133321B0-8374-B348-9E24-A290906A9BD4}
+      IID 336
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EB861083-7BE0-E748-A1CD-D0E5BE90D9CD}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 607.51771189477665
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3BA9C74A-A476-7447-9B45-D58DEB2010E1}
+      IID 337
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {DC540376-51CB-6948-91D2-D213860E2F10}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 613.15187669457771
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {999180D6-27BB-3D40-B2CB-7DC708DA2494}
+      IID 338
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B0B4F8A9-64CE-724A-98C8-F069DCC0D3B2}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 618.7860414943782
+      SNAPOFFS 0
+      LENGTH 2.59297916666685
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6DF3A469-15F2-4140-83E6-C7D575EB2952}
+      IID 339
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EEEDE0F1-218D-8245-9A59-0E370B3C1989}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 624.77234159416651
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {774DDE46-E2A2-AC49-AA92-A9A90FF0008E}
+      IID 340
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A9C6FB39-4A24-F940-9ED9-ECC704A86CE6}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 630.75864169395504
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C2CA9F72-8CDA-9747-A2AE-D0505FD06771}
+      IID 341
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {85C9DF4F-6B77-1C44-889B-BE1B2BB93B60}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 636.74494179374312
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0D56BFC8-9191-7C49-95B3-E24E54B04A42}
+      IID 342
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9F839A61-D57E-B64F-A56E-751725A276FC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 642.37910659354463
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3A85A249-E9A6-3F45-9977-BA75EA3DEE55}
+      IID 343
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {45951F65-9E4A-BD47-8C2F-57E63C3AAD89}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 648.36540669333306
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A946952E-77C6-4D4B-B485-7C77E40BB913}
+      IID 344
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CCB82E3D-7053-CD46-A2EB-B540D382D14F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 654.35170679312057
+      SNAPOFFS 0
+      LENGTH 2.59297916666708
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CCE59F63-1354-374C-A3A1-9956B1BE10BD}
+      IID 345
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B967CED6-64C8-7B48-AB70-F002BC1E743C}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 660.33800689290865
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {EE1023C3-34B8-F045-B87F-0E3B63A34569}
+      IID 346
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {08D5933B-E01E-E446-BADD-84D2401BD466}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 665.97217169270982
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0AC311DB-9FE6-4E4D-B6F0-A5FB1D1BC519}
+      IID 347
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9EDB5D95-8A11-214F-B5FC-C6D32576DAF6}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 671.95847179249836
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B854FA38-8FA5-7F4B-BA3E-1CB326260606}
+      IID 348
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F68F8910-3ECF-5C4A-AA08-C997E1560A83}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 677.94477189228644
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9F994E0F-93E9-F644-9E28-ABFEDCFE09B6}
+      IID 349
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7A7FA579-A306-5D45-AFCA-172C82C1E673}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 684.283207292062
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B6DBA20E-2C86-9C4C-A773-BEFDCE12805F}
+      IID 350
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {82B1443B-D4E4-664F-84C6-8C9BF3F62287}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 689.91737209186351
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F24614D8-2B13-4A44-BB97-9FB59E1B8DC7}
+      IID 351
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {EC0B12DE-ECF7-AB4B-AD89-D2BCFAA47197}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 695.90367219165171
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {469BEE99-4E41-994E-8430-1F727B776A9C}
+      IID 352
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F7B332D5-5939-9440-91A0-1327E06DFD72}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 701.88997229144013
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AB2FFEEE-3CD7-4041-BEAD-2E2B90B16832}
+      IID 353
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D2C9E860-6D83-6446-BC8B-6D5AC6F3A352}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 708.25757273455156
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F03D0062-DC0B-DB4A-B059-CB9FE18936A9}
+      IID 354
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {5844C99D-FC61-0E45-A24A-7079992672EF}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 713.89173753435273
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6BBA5C43-6B20-C147-890D-F9BDC2361FB8}
+      IID 355
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8F94B3EF-A29F-0747-9969-E4BD4194A939}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 719.8780376341407
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {961A05A0-AC46-064B-903D-A5EDDB98FCFF}
+      IID 356
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C51A58E6-6CA2-8640-A611-D7C5F7EA13D5}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 725.86433773392957
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0E3ECE0C-C077-BA44-BC3F-CF1BFFB3F59E}
+      IID 357
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {04BDF978-1477-6940-8816-219421D009A0}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 731.49850253372995
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {967DE28B-7E92-4146-99C2-A292E0CA8926}
+      IID 358
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {175794ED-2314-2042-BDBB-05F5421E7BC0}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 737.13266733353089
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2484D5C7-727C-834D-8991-21EE10F90A4F}
+      IID 359
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {117F44A4-F6BF-D542-9B38-4A909319FFE9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 743.1189674333192
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {2F04B51A-ADEB-0E4A-B0BB-C1BD52201A64}
+      IID 360
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F4D724FF-73D9-BB47-81EB-114FE27B9DF7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 749.10526753310717
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D6532DB7-18D5-5A47-9B57-54DA768CF4A0}
+      IID 361
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {366682BC-EE94-344F-946A-08DE93920471}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 755.09156763289604
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F90CA369-09E7-054C-B220-15464F728117}
+      IID 362
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E38CDEA3-9528-3446-8FD1-6BDA0DF169BD}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 760.72573243269642
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {57D1C8B5-30AA-FF4D-BD09-08642A6D9E46}
+      IID 363
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F3EF5136-B0D3-E140-81E4-C27223139BBB}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 766.71203253248518
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {76F4B50F-DC5C-9248-B7AE-0660F0653C7C}
+      IID 364
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A3FC5D87-22A5-7A4F-AC3D-CE38248EE979}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 772.69833263227326
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {690B1725-6320-2441-8024-A1BCE69B8D8A}
+      IID 365
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8E512150-CAA1-9E43-BF9C-C26D8FFA4329}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 778.68463273206135
+      SNAPOFFS 0
+      LENGTH 2.59297916666674
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E5C26C34-569D-9240-931E-CB830AF6CE7A}
+      IID 366
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {24B6CCE4-003B-8044-9805-A5C43280318E}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 784.31879753186251
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C6434AF5-D7C7-3E47-96B3-98DB8DC05ACC}
+      IID 367
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3FD96B00-9714-4345-B767-9B63A200F4E2}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 790.30509763165048
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {787BBAE1-138B-7D41-BA4C-9FDAB65D1488}
+      IID 368
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {761FAB7D-D484-A641-8E31-9300AEF139E4}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 796.29139773143936
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9FB6067A-D821-7E42-B173-40620F56F65E}
+      IID 369
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7284ECE0-6CD6-934D-B077-B099E80E320C}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 802.6298331312147
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {EA008B71-FACC-A14B-A061-E46E854FE141}
+      IID 370
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {35D7E03F-E1F7-CB43-BA88-F9906421C6D7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 808.26399793101621
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {065C1182-E061-1E42-BAD0-0D8C13C9E862}
+      IID 371
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {17D9A2C5-E73D-E946-A25E-E15BF4902ED0}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 814.25029803080417
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C75B0039-0F9F-4243-87D3-CF0199F82608}
+      IID 372
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {BF405D6F-0529-2948-9F7F-D96CF2455EB9}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 820.23659813059305
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DC128606-A156-144A-9E12-36D4A9F636DB}
+      IID 373
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E57DD5D0-43D0-E645-8204-ECEC9D40D90F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 825.87076293039343
+      SNAPOFFS 0
+      LENGTH 2.59297916666651
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {144735F9-1959-6142-98B5-B2301C1CF5DB}
+      IID 374
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F17AC3B1-82F9-CA40-A99B-9232D2758492}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 831.5049277301938
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {713FAF04-ECA0-0D4F-9A7C-3162EFA0B9D5}
+      IID 375
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {07029D5C-ECA5-324D-BDB4-5BEB1D70E57E}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 837.49122782998268
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {19EA1AA4-A07F-9344-8043-D577A8FE106D}
+      IID 376
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6E6D6447-97A8-A747-BF9C-37D9FB854A77}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 843.47752792977064
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6420A2CA-553A-BB4A-83C9-D979C14167BC}
+      IID 377
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E75C23D4-C84B-384C-AC5C-EC9A5F430469}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 849.11169272957181
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {079BAB2D-ED0A-D84E-AF43-24EB763336F7}
+      IID 378
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {872F1026-E82B-1142-841A-564FE2E3FE44}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 854.7458575293723
+      SNAPOFFS 0
+      LENGTH 2.59297916666731
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {8A28B546-F0BE-394F-A7BC-89F50036AE03}
+      IID 379
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7B2DCED3-66BB-0B4D-9927-25DC694BFB52}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 860.73215762916027
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AC3D4029-1BD6-1244-9E17-6E991E0FF368}
+      IID 380
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D5393DBF-FC26-DC46-B8AA-5CC0F4EF656D}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 866.71845772894915
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {02DBC470-5BF4-844C-9414-DD4A0685DF8F}
+      IID 381
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {60A41F2C-4C43-2A49-BC83-4143BFB6DAAF}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 872.70475782873712
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6CF88D8E-567D-FF40-B082-6688A97BA1CB}
+      IID 382
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B4083711-2C2F-C94E-B3FE-0B5ABCC7541B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 878.33892262853863
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D9A7EA88-43F7-A547-B190-6A1B5C8439F9}
+      IID 383
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2E4DE2DA-07A6-384C-8888-C9363E828C55}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 884.3252227283275
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C18C55B4-D2EB-7E4D-9C5A-D82D4B655D2B}
+      IID 384
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D96A7A8B-C9F7-0043-BD8B-BE08EADF7A60}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 890.31152282811445
+      SNAPOFFS 0
+      LENGTH 2.59297916666731
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D8483FAD-33F9-9E45-8EC1-9072A2F4188E}
+      IID 385
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {19169A96-CD90-234B-9C62-DBB65DB0ADB1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 896.29782292790264
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {27A2450B-1C03-E748-A335-C829FC5C33A3}
+      IID 386
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6471D810-6C73-C24B-9BA9-867CBA199EAC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 901.93198772770359
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6155249E-B804-5944-BA1F-BD9C25EFE942}
+      IID 387
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {4DBAE818-71C6-C148-9A7C-74125CFFCD2E}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 907.91828782749246
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BB2B5350-C652-C248-8D2F-7EE3F00703B9}
+      IID 388
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B0D8D407-0F18-984A-8559-C733C555130F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 913.90458792728043
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F681E3A9-68FD-F94B-96F6-76B4339C6FF3}
+      IID 389
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E97F7556-DF51-424F-9F91-979A1BB9ACF1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 920.24302332705577
+      SNAPOFFS 0
+      LENGTH 2.59297916666662
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {38C50F3D-4ABE-E24B-BC6F-03C97C523D79}
+      IID 390
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B3708611-900A-B04E-93ED-E11ABB230026}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 925.87718812685728
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {67A62797-25DF-3B4A-82A0-27DFC2E84F09}
+      IID 391
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {685402E1-6D68-924E-8E25-3F5049CF7999}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 931.86348822664615
+      SNAPOFFS 0
+      LENGTH 2.59297916666549
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {499BFDC3-CD6A-8345-B149-06F472F7A170}
+      IID 392
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CAC0927A-DA07-E840-8844-75613F27C583}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 937.84978832643435
+      SNAPOFFS 0
+      LENGTH 2.59297916666605
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {4AF98217-E6A1-8D45-993B-4F5E87A80404}
+      IID 393
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F5270462-0768-464A-86B7-BDFFD77FFD2F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 944.80281557482874
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AC041977-F1EB-3746-97B5-916DCEE30921}
+      IID 428
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {FC0A0028-7B9B-3F4B-8361-0B23B44CB8D8}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 950.78911567461762
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {65822D43-A052-3843-A179-B83E49C8F19C}
+      IID 429
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3A40BDA9-F1DE-D340-AC53-9EDD152AF8AC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 955.18376374006891
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7F575576-0C02-2544-8BA5-390CB2BCAFD7}
+      IID 434
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {11BE3CC6-2914-914F-9D01-73D5C602B3A1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 961.1700638398579
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F0E6D078-0433-0C44-BF6C-D86990A559F1}
+      IID 435
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {870808E1-589D-C74F-B4A2-DEB045B3F31A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 967.15636393964473
+      SNAPOFFS 0
+      LENGTH 2.59297916666742
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BAC6FBB2-5340-874F-894D-F7331DBDF26B}
+      IID 436
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {82628136-C7A6-9B4B-9A03-94771CD26E98}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 973.14266403943316
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D41E74F6-B15E-104C-B80B-7609BB77F928}
+      IID 437
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {70EF9D5C-04CE-4547-8CA7-759E30CF94B7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 978.77682883923387
+      SNAPOFFS 0
+      LENGTH 2.59297916666685
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C0DA6C9C-F168-1C4A-AF28-3502B6E8FA02}
+      IID 438
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {FE2D6CD0-2DAC-E644-911E-3D770DDFDF2F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 984.76312893902286
+      SNAPOFFS 0
+      LENGTH 2.59297916666583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {47BF8B1D-984B-ED41-BB67-28880AE17734}
+      IID 439
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B0CF0CA4-472C-C54F-8664-8DB269DDF4EC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 990.74942903881072
+      SNAPOFFS 0
+      LENGTH 2.59297916666685
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CB16E882-4F24-124F-B176-35668E247D9B}
+      IID 440
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CAB189B6-3E02-034B-80E1-603025D50E88}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 997.08786443858605
+      SNAPOFFS 0
+      LENGTH 2.59297916666685
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {634F3777-4FE3-4744-A169-5E489B916206}
+      IID 441
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {ADE352DE-C0D9-A74C-ACF4-A227891496E3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 1002.7220292383876
+      SNAPOFFS 0
+      LENGTH 2.59297916666628
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {238C047C-0D50-B84E-95B7-47030BCC5706}
+      IID 442
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {BB5F9949-9159-BA47-87E0-6EB7D4FCACC1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 1008.7083293381763
+      SNAPOFFS 0
+      LENGTH 2.59297916666537
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E1AEA72C-8635-1241-BC8B-F25364C4850A}
+      IID 443
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {58F6C26E-89D3-9749-AE82-09FEE73E510F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 1014.694629437965
+      SNAPOFFS 0
+      LENGTH 2.5929791666664
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DCFFE9F7-01CF-D040-9F4F-9E6AE9B5E36F}
+      IID 444
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E9997780-F681-E141-8D52-13EA1577648D}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+    <ITEM
+      POSITION 1021.6476566863586
+      SNAPOFFS 0
+      LENGTH 2.59297916666617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7C6AF20E-51F8-5445-865B-FA649938E5B0}
+      IID 445
+      NAME freesound_community-wipers-90675.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1A5F8FA9-5B2A-D146-96DF-46267B3A0A3B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-wipers-90675.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-wipers-90675.mp3
+      >
+    >
+  >
+  <TRACK {A6B307BD-00EA-DC4F-A90F-86A21C3A90EA}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A6B307BD-00EA-DC4F-A90F-86A21C3A90EA}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+>

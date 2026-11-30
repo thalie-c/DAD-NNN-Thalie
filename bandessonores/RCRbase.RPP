@@ -1,0 +1,1036 @@
+<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796027248 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3455 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 1437.17635420286
+  ZOOM 0.51141949131752 0 0
+  VZOOMEX 6 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 1
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE "/Users/creusetemery/Documents/esad/2026-2027/vr/vrbasewithwind2.mp3"
+  RENDER_FMT 0 2 44100
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    bDNwbYAAAAAAAAAAAgAAAP////8EAAAAgAAAAAAAAAA=
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 1022.4344595150212
+  SELECTION2 0 1022.4344595150212
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 2.86212268916982 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {51D4E5D5-8C22-4646-9F47-AAE954CE86C6}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {D40A3542-D5A7-7243-AE26-9A6272F9D6E1}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1
+  RULERLANE 2 8 "" 0 -1
+  <PROJBAY
+  >
+  <TRACK {F74A07C8-1432-A94F-884F-AD975E8C39D7}
+    NAME 1
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 2.5089530007981 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 5088 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F74A07C8-1432-A94F-884F-AD975E8C39D7}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 115 498 724 393
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3i: Studio Instrument Collection (Akai Professional)" "Studio Instrument Collection.vst3" 0 "" 1215015437{ABCDEF019182FAEB53564B5853564B58} ""
+        DaprSO5e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABhAwAAAQAAAP//AAA=
+        UQMAAAEAAAACAAAAnQIAAAAAAABIeXBlAC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvQWthaS9TdHVkaW8gSW5zdHJ1bWVudCBDb2xsZWN0aW9uL1ByZXNldHMv
+        QUlSIE11c2ljIFRlY2hub2xvZ3kgLSBNUEMgLSBIeXBlL1ByZXNldHMvMTI2Ni1TdHJpbmdzK0JyYXNzLUR5bmFtaWMgU3RyaW5ncy54cGwAAAABAAAAAAAAAAEAAAAB
+        AAAAAAAAAFN0cmluZ3MAL0xpYnJhcnkvQXBwbGljYXRpb24gU3VwcG9ydC9Ba2FpL01QQy9Db250ZW50L2NvbS5ha2FpcHJvLm1wYy5leHBhbnNpb24ubXBrZHJ1bWtp
+        dHMvOTBzLUtpdC1TQSBTd2F0IEVtIDEwMy54cG0AAAAAAAAAAAAAAAAAAABNYWNybyAxAAAAAD9NYWNybyAyAD0KVz5NYWNybyAzAMzMTD5NYWNybyA0AK5HYT5NYWNy
+        byA1AOtRuD1NYWNybyA2AGZm5j5EZWxheQAzMzM/UmV2ZXJiABSuBz8AAAAAAAAAAAAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAA
+        PwAAAD8AAAA/AAAAPwAAAD8zMzM/AABAP4/CNT+F6xE/FK4HP4/CNT+PwjU/j8I1P4/CNT+PwjU/j8I1P1K4Hj8pXA8/zcwMP83MDD/MzEw/AAAAPwAAAD8AAAA/Urge
+        PwAAAD+F69E+9igcPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACA
+        PwAAgD8AAIA/AACAPwAAgD8AAIA/egUAAAEAAAAWAwAAAQAAAAIAAAAAAAAAaXNQbHVnaW5NaXNzaW5nTm90aWZpY2F0aW9uUG9wdXBWaXNpYmxlAAEBA21pc3NpbmdQ
+        bHVnaW5OYW1lc0xpc3QAAQQFW10AAQAAAAAAAAAAAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQABAUJ5cGFzcwABAQMAHQAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAAAAAAAA
+        AA==
+        AAAAAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {B49DB8C9-E326-0B4D-8C12-9945169B2CE4}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 0.90572916666667
+      SNAPOFFS 0
+      LENGTH 262.85833333333335
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BAFD0792-7F00-074A-B93C-709C62ADD446}
+      IID 178
+      NAME 01-1-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C5F23C57-4CE7-6D40-82BA-D99463CC66F2}
+      RECPASS 22
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {B120A60A-70DD-2A47-9FFC-D7CA357CF5FB}
+        E 1060 90 0d 08
+        E 0 90 0d 08
+        E 136587 90 0e 08
+        E 0 90 0e 08
+        E 9426 80 0d 00
+        E 0 80 0d 00
+        E 61541 90 10 08
+        E 0 90 10 08
+        E 3726 80 0e 00
+        E 0 80 0e 00
+        E 21549 90 0e 08
+        E 0 90 0e 08
+        E 23382 90 0c 08
+        E 0 90 0c 08
+        E 80260 90 11 08
+        E 0 90 11 08
+        E 5490 80 0c 00
+        E 0 80 0c 00
+        E 76145 80 11 00
+        E 0 80 11 00
+        E 582 90 11 25
+        E 0 90 11 25
+        E 648 80 11 00
+        E 0 80 11 00
+        E 2671 90 0f 08
+        E 0 90 0f 08
+        E 53322 80 0f 00
+        E 0 80 0f 00
+        E 23825 80 10 00
+        E 0 80 10 00
+        E 28 80 0e 00
+        E 0 80 0e 00
+        E 4446 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {E8F33451-C281-AC4C-A7E5-1F1BF55E832C}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 246
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+    <ITEM
+      POSITION 248.27715122985617
+      SNAPOFFS 0
+      LENGTH 262.85833333333335
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5AF6D23D-1051-3F46-B0C6-8BA231242763}
+      IID 179
+      NAME 01-1-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CBE97C41-D532-904B-BBD2-2EAB6914A593}
+      RECPASS 22
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {AA1B27EB-A569-8D49-B01D-CDF192328F33}
+        E 1060 90 0d 08
+        E 0 90 0d 08
+        E 136587 90 0e 08
+        E 0 90 0e 08
+        E 9426 80 0d 00
+        E 0 80 0d 00
+        E 61541 90 10 08
+        E 0 90 10 08
+        E 3726 80 0e 00
+        E 0 80 0e 00
+        E 21549 90 0e 08
+        E 0 90 0e 08
+        E 23382 90 0c 08
+        E 0 90 0c 08
+        E 80260 90 11 08
+        E 0 90 11 08
+        E 5490 80 0c 00
+        E 0 80 0c 00
+        E 76145 80 11 00
+        E 0 80 11 00
+        E 582 90 11 25
+        E 0 90 11 25
+        E 648 80 11 00
+        E 0 80 11 00
+        E 2671 90 0f 08
+        E 0 90 0f 08
+        E 53322 80 0f 00
+        E 0 80 0f 00
+        E 23825 80 10 00
+        E 0 80 10 00
+        E 28 80 0e 00
+        E 0 80 0e 00
+        E 4446 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {FF819035-3BD6-7245-9E73-0BB7D8257E4B}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 247
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+    <ITEM
+      POSITION 483.5493088238627
+      SNAPOFFS 0
+      LENGTH 262.85833333333312
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {15E4D0AE-8368-2448-B10B-6FCCD7554B1C}
+      IID 180
+      NAME 01-1-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {4614E0F0-2484-B142-96EF-BA2DE99ED8BE}
+      RECPASS 22
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {1FC37598-86E2-7046-A9A8-2EA1D0DE4174}
+        E 1060 90 0d 08
+        E 0 90 0d 08
+        E 136587 90 0e 08
+        E 0 90 0e 08
+        E 9426 80 0d 00
+        E 0 80 0d 00
+        E 61541 90 10 08
+        E 0 90 10 08
+        E 3726 80 0e 00
+        E 0 80 0e 00
+        E 21549 90 0e 08
+        E 0 90 0e 08
+        E 23382 90 0c 08
+        E 0 90 0c 08
+        E 80260 90 11 08
+        E 0 90 11 08
+        E 5490 80 0c 00
+        E 0 80 0c 00
+        E 76145 80 11 00
+        E 0 80 11 00
+        E 582 90 11 25
+        E 0 90 11 25
+        E 648 80 11 00
+        E 0 80 11 00
+        E 2671 90 0f 08
+        E 0 90 0f 08
+        E 53322 80 0f 00
+        E 0 80 0f 00
+        E 23825 80 10 00
+        E 0 80 10 00
+        E 28 80 0e 00
+        E 0 80 0e 00
+        E 4446 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {04C88B01-5CC8-8845-BB1B-3B90137DDC59}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 248
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+    <ITEM
+      POSITION 733.00873220243238
+      SNAPOFFS 0
+      LENGTH 262.85833333333289
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3D892D56-A868-FB42-8D0E-7E5109C0CAB2}
+      IID 181
+      NAME 01-1-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {07BC5CC3-24E4-5648-9532-F64D88BA5B86}
+      RECPASS 22
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {E08EA654-CCFA-2247-9E4E-9233C4E29689}
+        E 1060 90 0d 08
+        E 0 90 0d 08
+        E 136587 90 0e 08
+        E 0 90 0e 08
+        E 9426 80 0d 00
+        E 0 80 0d 00
+        E 61541 90 10 08
+        E 0 90 10 08
+        E 3726 80 0e 00
+        E 0 80 0e 00
+        E 21549 90 0e 08
+        E 0 90 0e 08
+        E 23382 90 0c 08
+        E 0 90 0c 08
+        E 80260 90 11 08
+        E 0 90 11 08
+        E 5490 80 0c 00
+        E 0 80 0c 00
+        E 76145 80 11 00
+        E 0 80 11 00
+        E 582 90 11 25
+        E 0 90 11 25
+        E 648 80 11 00
+        E 0 80 11 00
+        E 2671 90 0f 08
+        E 0 90 0f 08
+        E 53322 80 0f 00
+        E 0 80 0f 00
+        E 23825 80 10 00
+        E 0 80 10 00
+        E 28 80 0e 00
+        E 0 80 0e 00
+        E 4446 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {DB6AE811-9184-D146-9F94-7A4C6E7E2E56}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 249
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+    <ITEM
+      POSITION 970.64543409386613
+      SNAPOFFS 0
+      LENGTH 51.78902542115509
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {63E21FE8-CB00-AD4B-A725-5F859334FC6A}
+      IID 182
+      NAME 01-1-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {369B7540-7DC9-A644-8ED0-6872883B2C1F}
+      RECPASS 22
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {AC62CEED-65A4-4347-BC0A-E9DAD01A407D}
+        E 1060 90 0d 08
+        E 0 90 0d 08
+        E 136587 90 0e 08
+        E 0 90 0e 08
+        E 9426 80 0d 00
+        E 0 80 0d 00
+        E 61541 90 10 08
+        E 0 90 10 08
+        E 3726 80 0e 00
+        E 0 80 0e 00
+        E 21549 90 0e 08
+        E 0 90 0e 08
+        E 23382 90 0c 08
+        E 0 90 0c 08
+        E 80260 90 11 08
+        E 0 90 11 08
+        E 5490 80 0c 00
+        E 0 80 0c 00
+        E 76145 80 11 00
+        E 0 80 11 00
+        E 582 90 11 25
+        E 0 90 11 25
+        E 648 80 11 00
+        E 0 80 11 00
+        E 2671 90 0f 08
+        E 0 90 0f 08
+        E 53322 80 0f 00
+        E 0 80 0f 00
+        E 23825 80 10 00
+        E 0 80 10 00
+        E 28 80 0e 00
+        E 0 80 0e 00
+        E 4446 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {4C16C15E-3841-F74E-851F-863408C5FDC6}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 250
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+  >
+  <TRACK {FDB8C3EF-F0EF-CA46-8045-9DF2C41F3975}
+    NAME 2
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.09890631278077 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {FDB8C3EF-F0EF-CA46-8045-9DF2C41F3975}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 64
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1.1 0.01 4 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D2EA1001-A691-2C49-BC1F-64D55829AAF8}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {94B62E5C-1B57-CD46-BFB1-5D3A8C3CFFBD}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 60
+      SNAPOFFS 0
+      LENGTH 44.56059213612231
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 4 1 1 0 0
+      FADEOUT 1.1 0.01 2.43164167758424 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C59D8D21-FFA7-064A-8C95-7DCDA9D6A6F5}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 112
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {FC116287-BDE0-EF42-ADD1-4C5781B68EF3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 102.12895045853807
+      SNAPOFFS 0
+      LENGTH 40.99053113642003
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 2.43164167758424 1 1 0 0
+      FADEOUT 1.1 0.01 2.77901906009626 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {88D2E28A-34A4-1F4E-BEF6-7199F2DB2213}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 21.33391715795747
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {5AA39E4E-529E-E64C-8F8B-1C54C5BADACF}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 140.34046253486184
+      SNAPOFFS 0
+      LENGTH 85.10745871544839
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 2.77901906009626 1 1 0 0
+      FADEOUT 1.1 0.01 3.1263964426083 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {30113F3D-074F-944D-AAC0-916A62121AA3}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 115.47318781871877
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {026B87DD-6F6B-D747-9CAB-7722D8FE7511}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 222.32152480770193
+      SNAPOFFS 0
+      LENGTH 87.88647777554465
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 3.1263964426083 1 1 0 0
+      FADEOUT 1.1 0.01 5.90541550270456 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {8DFB93B8-8DC6-8D41-9AF2-E71762DE4F35}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 114.33418249019914
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {2F33107D-7B12-E44C-81F5-B1E96807702F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 304.30258708054203
+      SNAPOFFS 0
+      LENGTH 83.02319442037617
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 5.90541550270456 1 1 0 0
+      FADEOUT 1.1 0.01 7.2949250327527 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C89C8302-D64A-BC4E-AC84-1111B92D3C41}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 111.11091286660732
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {1E61588B-C99A-1F44-A1CA-F097E71A64D3}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 380.0308564681655
+      SNAPOFFS 0
+      LENGTH 85.45483609796042
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 7.2949250327527 1 1 0 0
+      FADEOUT 1.1 0.01 5.55803812019258 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {9A34E1D6-50B5-DE4C-9550-FDE12064E66F}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 114.14043612823207
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {2DBE5D2B-61D1-9645-899C-2AA59A76DFBC}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 459.92765444593334
+      SNAPOFFS 0
+      LENGTH 91.36025160066498
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 5.55803812019258 1 1 0 0
+      FADEOUT 1.1 0.01 7.29492503275264 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E1A1B5A5-DCEE-CE4D-895E-122F290DE12A}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 103.96961885439956
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {48EE24B9-817C-8141-AE4F-0C36F8BE0EF1}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 543.99298101384568
+      SNAPOFFS 0
+      LENGTH 73.68208882387853
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 7.29492503275264 1 1 0 0
+      FADEOUT 1.1 0 8.72251829412812 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {44E7612C-A19F-854F-BDB8-92A058DD9A4F}
+      IID 183
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {BC5D3A91-F03E-B04C-BE20-36973247C9DB}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 608.95255154359609
+      SNAPOFFS 0
+      LENGTH 73.6820888238783
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 8.72251829412812 1 1 0 0
+      FADEOUT 1.1 0 9.41727305915197 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5E6D6078-7420-B64B-8A46-6EB7164E1D36}
+      IID 203
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {F72DFFD2-7721-3447-8555-8EB3CFEBC310}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 673.21736730832242
+      SNAPOFFS 0
+      LENGTH 73.68208882387842
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 9.41727305915197 1 1 0 0
+      FADEOUT 1.1 0 7.90081187591238 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5EFDEE24-97F5-1F4C-B447-27EE69F1E8F4}
+      IID 204
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {986308A7-37EB-5240-852E-85072DDD036A}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 738.99864425628846
+      SNAPOFFS 0
+      LENGTH 64
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 7.90081187591238 1 1 0 0
+      FADEOUT 1.1 0.01 6.9685828889169 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {4B5ED2D1-99E7-E941-9372-77856AFEF301}
+      IID 205
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {CA24C79B-894F-0B40-8F12-1E76E7D1267F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 796.03006136737156
+      SNAPOFFS 0
+      LENGTH 73.68208882387842
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 6.9685828889169 1 1 0 0
+      FADEOUT 1.1 0 10.6262262433147 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {677F3B81-CED9-9A49-96BE-D2D31C9C4C13}
+      IID 209
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {753F650C-BB08-1E40-83B3-2F135C2DCBC7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 859.08592394793527
+      SNAPOFFS 0
+      LENGTH 73.6820888238783
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 10.6262262433147 1 1 0 0
+      FADEOUT 1.1 0 15.0441529209337 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {537AB097-2CCE-1F43-B2C1-6930610D8B18}
+      IID 210
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {D74047D2-9111-764F-B8AD-15BFBEF0C3B2}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 917.72385985087988
+      SNAPOFFS 0
+      LENGTH 73.6820888238783
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 15.0441529209337 1 1 0 0
+      FADEOUT 1.1 0 42.35497238257904 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F3AF35E2-F79D-6249-8AE0-3DF2279090C8}
+      IID 211
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {AD3D7373-871F-2D49-A5A6-D21B699CD417}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+    <ITEM
+      POSITION 949.05097629217914
+      SNAPOFFS 0
+      LENGTH 73.68208882387808
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 42.35497238257904 1 1 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B001C96B-FE84-F646-88B1-C728703E0DF9}
+      IID 212
+      NAME freesound_community-inside-car-driving-24677.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 109.77816117612065
+      PLAYRATE 1 1 -2 -1 0 0.0025
+      CHANMODE 0
+      GUID {604A4FC8-6431-5047-B92C-DDD55F35CBA6}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-driving-24677.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-driving-24677.mp3
+      >
+    >
+  >
+  <TRACK {8DCAC321-6ED9-2544-BF8A-0F073B06FD4D}
+    NAME 3
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.75752320261436 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 5088 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {8DCAC321-6ED9-2544-BF8A-0F073B06FD4D}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 49 70 1421 801
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3i: Studio Instrument Collection (Akai Professional)" "Studio Instrument Collection.vst3" 0 "" 1215015437{ABCDEF019182FAEB53564B5853564B58} ""
+        DaprSO5e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABqAwAAAQAAAP//AAA=
+        WgMAAAEAAAACAAAApgIAAAAAAABGYWJyaWMgWEwAL0xpYnJhcnkvQXBwbGljYXRpb24gU3VwcG9ydC9Ba2FpL1N0dWRpbyBJbnN0cnVtZW50IENvbGxlY3Rpb24vUHJl
+        c2V0cy9BSVIgTXVzaWMgVGVjaG5vbG9neSAtIE1QQyAtIEZhYnJpYyBYTC9QcmVzZXRzLzE2MjUtRWwgR3VpdGFycy1MZXMgUGF1bCBMZWFkLnhwbAAAAAEAAAAAAAAA
+        AQAAAAEAAAAAAAAAR3VpdGFyAC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvQWthaS9NUEMvQ29udGVudC9jb20uYWthaXByby5tcGMuZXhwYW5zaW9uLm1wa2Ry
+        dW1raXRzLzkwcy1LaXQtU0EgU3dhdCBFbSAxMDMueHBtAAAAAAAAAAAAAAAxAAAAQ3V0b2ZmAAAAAD9SZXNvbmFuY2UAAAAAP0F0dGFjawAAAAA/UmVsZWFzZQAAAAA/
+        Rm9ybWFudAAAAAA/U2FtcGxlIFN0YXJ0AAAAAD9EZWxheQC4HgU/UmV2ZXJiAK5H4T0AAAAAAAAAAAAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAA
+        AD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8zMzM/AABAP4/CNT+F6xE/FK4HP4/CNT+PwjU/j8I1P4/CNT+PwjU/j8I1P1K4Hj8pXA8/zcwMP83MDD/MzEw/AAAAPwAA
+        AD8AAAA/UrgePwAAAD+F69E+9igcPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAA
+        gD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/ngQAAAEAAADQAgAAAQAAAAIAAAAAAAAAaXNQbHVnaW5NaXNzaW5nTm90aWZpY2F0aW9uUG9wdXBWaXNpYmxlAAEB
+        A21pc3NpbmdQbHVnaW5OYW1lc0xpc3QAAQQFW10AAQAAAAAAAAAAAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQABAUJ5cGFzcwABAQMAHQAAAAAAAABKVUNFUHJpdmF0ZURh
+        dGEAAAAAAAAAAA==
+        AAAAAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {DCFB041F-42E0-B344-8F0E-68DD26A94AE1}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 1022.4344595150212
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F31975BB-C37D-6840-B434-E2E49023864A}
+      IID 184
+      NAME freesound_community-inside-car-noise-while-driving-29978.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0.50920606729325
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F79BB9A0-6E90-2442-AD16-6D48AE59ECB8}
+      <SOURCE MP3
+        FILE "Media/freesound_community-inside-car-noise-while-driving-29978.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-inside-car-noise-while-driving-29978.mp3
+      >
+    >
+  >
+  <TRACK {F24A40ED-5558-8E47-87B4-02722CA5FCC4}
+    NAME dbsound-car-interior-sound-246025
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.06479230471867 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F24A40ED-5558-8E47-87B4-02722CA5FCC4}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 1022.4344595150212
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3506A091-8D58-2D44-84BF-936490910FEE}
+      IID 185
+      NAME dbsound-car-interior-sound-246025.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {909C6153-36FA-DA42-BE0B-F5C2A4FEF164}
+      <SOURCE MP3
+        FILE "Media/dbsound-car-interior-sound-246025.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/dbsound-car-interior-sound-246025.mp3
+      >
+    >
+  >
+>
