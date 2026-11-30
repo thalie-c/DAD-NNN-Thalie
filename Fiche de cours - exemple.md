@@ -13,7 +13,7 @@
 ### Présentation personnelle
 
 - Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :
-- J'aimerais créer un jeu vidéo contemplatif/narratif en temps réel et majoritairement sonore. Pour cela j'aimerais d'abords faire des recherches sur le sujet du temps réel dans le jeux vidéo, sur différents artistes novateur et leurs médium utilisé. Ensuite j'aimerais trouver le meilleur outil afin que je puisse commencer a coder. Ensuite j'aimerais écrire les différents événements du jeu et enfin faire la bande sonore et l'interface visuelle. 
+- J'aimerais créer un jeu vidéo contemplatif/narratif en temps réel et majoritairement sonore. Pour cela j'aimerais d'abords faire des recherches sur le sujet du temps réel dans le jeux vidéo, sur différents artistes novateur et leurs médium utilisé. Ensuite j'aimerais trouver le meilleur outil afin que je puisse commencer a coder. Ensuite j'aimerais écrire les différents événements du jeu et enfin faire la bande sonore. 
 
 ### Compétences
 
@@ -37,14 +37,17 @@
 
 - **Nom de projet** Rainy Car Ride
 - **Description du projet (environ 150 mots) :**
-Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'"écoute réduite" de Pierre Schaeffer. Le temps réel ajoute une exigence de présence :  les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite. Cette rareté fait de l'attente une matière narative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal a l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Leprojet se situe ainsi entre jeu vidéo, installation sonore et fiction radiographique.
+Rainy Car Ride est un jeu vidéo contemplatif et narratif, presque entièrement sonore, qui se déroule en temps réel. Le joueur incarne un enfant assis à l'arrière d'une voiture conduite par ses parents, prisonnier d'un voyage sans fin : une boucle temporelle se réinitialise chaque jour à minuit. Tout passe par l'écoute : la pluie sur la carrosserie, le moteur, la radio, les bruits de la route et de l'habitacle.
+Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : un embouteillage vers 18h, l'enlèvement d'une vache par des extraterrestres, un ami qui téléphone en catastrophe. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.
+Le projet prend la forme d'une installation sans écran : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle.
+
 
 #### Thématiques de recherche
 
-- **Les thématiques que je cherche aborder sont la narration sonore et le temps réel**
+- **Les thématiques que je cherche à aborder sont la narration sonore et le temps réel**
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
-- La narration sonore est un sujet qui me plaît particulièrement car je trouve que c'est un moyen de médiation sous-utilisé dans le monde de l'art actuel. Je pense qu'un jeu vidéo sonore peut être autant immersif qu'un jeu majoritairement visuel et je pense aussi que l'art visuel atténue la force et l'impact d'une bonne bande sonore. 
-Parallèlement l’idée du temps réel et des événements disponibles que temporairement apporte un certain enjeu et une immersion supplémentaire. Le temps réel, en demandant au joueur d’être présent à de moments précis de la journée afin de découvrir l’ensemble des événements possible, amène le joueur à penser au jeux de manière réaliste. 
+- La narration sonore est un sujet qui me plaît particulièrement car je trouve que c'est un moyen de médiation sous-utilisé dans le monde de l'art actuel. Je pense qu'un jeu vidéo sonore peut être autant immersif qu'un jeu majoritairement visuel et je pense aussi que l'image tend à reléguer la bande sonore au second plan. 
+Parallèlement l’idée du temps réel et des événements disponibles seulement temporairement apporte un certain enjeu et une immersion supplémentaire. Le temps réel, en demandant au joueur d’être présent à des moments précis de la journée afin de découvrir l’ensemble des événements possibles, inscrit le jeu dans la vie réelle du joueur. 
 
 
 ## Parti pris
@@ -64,6 +67,7 @@ Unity, installation, spatialisation quadriphonique et horloge réelle.
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
+Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'« écoute réduite » de Pierre Schaeffer. Le temps réel ajoute une exigence de présence : les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite. Cette rareté fait de l'attente une matière narrative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal à l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Le projet se situe ainsi entre jeu vidéo, installation sonore et fiction radiophonique.
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
 // 
 
@@ -77,6 +81,7 @@ Unity, installation, spatialisation quadriphonique et horloge réelle.
 ### Accrochage de rendu
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
+Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce [faiblement éclairée]. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. [Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre.] Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée.
 
 ### Contribution au logiciel
 
@@ -108,11 +113,11 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 ### 27/11/2026
 
 - **Ce que j'ai fais :**
-  J'ai mis au point la correspondance temps/annimation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencer à composer ma bande sonore de base. J'ai appris à associer mon projet unity dans mon github. Et j'ai discuter de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
+  J'ai mis au point la correspondance temps/annimation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discuteé de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
 - **Problèmes rencontrés :**
   Je n'aurais peut-être pas de carte son à moi, sauf si je l'achète à temps, il va falloir que je l'emprunte au PAD ou à Elise Voet. 
 - **Prochaine étape :**
-   Commencer à composer le restes de mes événements sonores.
+   Commencer à composer le reste de mes événements sonores.
 
 ### 26/11/2026
 
@@ -121,7 +126,7 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 - **Problèmes rencontrés :**
   A part trouver des idées créatives, RAS.
 - **Prochaine étape :**
-   Modifier mon script afin que l'annimation soit coordonner avec le son et le temps réel. 
+   Modifier mon script afin que l'animation soit coordonné avec le son et le temps réel. 
 
 ### 25/11/2026
 
@@ -135,7 +140,7 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 ### 24/11/2026
 
 - **Ce que j'ai fais :**
-  J'ai fait des recherches sur différentes inspiration et j'ai mis au clair mon projet. J'ai choisis d'abandonner un visuel réaliste et j'ai fais le parti pris de ne pas utiliser de voix en rappellant le travail de Pierre Schaeffer.
+  J'ai fais des recherches sur différentes inspiration et j'ai mis au clair mon projet. J'ai choisis d'abandonner un visuel réaliste et j'ai fais le parti pris de ne pas utiliser de voix en rappellant le travail de Pierre Schaeffer.
 - **Problèmes rencontrés :**
   J'ai réalisé en faisant des essais de croquis d'installation que le visuel ne doit pas être réaliste, ce qui me donne envie de faire ce projet en vr sur unity afin d'avoir la spatialisation du casque de manière auditive et l'isolation du bandage de yeux. Une pratique un peu détournée de la première utilisation de la vr.
 - **Prochaine étape :**
