@@ -75,7 +75,6 @@ Pierre Schaeffer, Traité des objets musicaux (1966) : l'« écoute réduite »,
 Michel Chion, L'Audio-vision (1990) : la notion de « vococentrisme », que mon projet cherche à renverser.
 - Art sonore et temps réel
 Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se superpose à l'espace réel du spectateur.
-Christian Marclay, The Clock (2010) : une œuvre synchronisée sur l'heure réelle, où la présence du spectateur à un moment donné compte.
 Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles.
 - Jeux et fiction interactive
 Proteus (Ed Key et David Kanaga, 2013) : un jeu contemplatif où le monde est musique.
