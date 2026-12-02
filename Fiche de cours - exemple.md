@@ -13,7 +13,7 @@
 ### Présentation personnelle
 
 - Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :
-- J'aimerais créer un jeu vidéo contemplatif/narratif en temps réel et majoritairement sonore. Pour cela j'aimerais d'abords faire des recherches sur le sujet du temps réel dans le jeux vidéo, sur différents artistes novateur et leurs médium utilisé. Ensuite j'aimerais trouver le meilleur outil afin que je puisse commencer a coder. Ensuite j'aimerais écrire les différents événements du jeu et enfin faire la bande sonore. 
+- J'aimerais créer un jeu vidéo contemplatif/narratif en temps réel et majoritairement sonore. Pour cela j'aimerais d'abord faire des recherches sur le sujet du temps réel dans le jeu vidéo, sur différents artistes novateurs et leurs médiums utilisé. Ensuite j'aimerais trouver le meilleur outil afin que je puisse commencer a coder. Ensuite j'aimerais écrire les différents événements du jeu et enfin faire la bande sonore. 
 
 ### Compétences
 
@@ -81,8 +81,7 @@ Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent
 ### Accrochage de rendu
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
-Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce [faiblement éclairée]. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. [Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre.] Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée.
-
+Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce [faiblement éclairée]. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. [Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre.] Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Eventuellement je pourrais apporter un énorme ours en peluche pour rendre explicite le fait que l'on soit un enfant.
 ### Contribution au logiciel
 
 // Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
@@ -109,6 +108,24 @@ Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écr
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+
+### 02/12/2026
+
+- **Ce que j'ai fais :**
+  J'ai appris comment bien spatialiser le son avec la carte son et le software grâce à Robin. J'ai travaillé sur Unity afin de régler le problème de volume trop faible en découvrant et ajoutant un élément d'audio mixer. J'ai aussi repris en main le système d'animation en mettant au clair la différence entre l'élément animator, animation et clip. J'ai aussi composé 3 autres événements sonores.
+- **Problèmes rencontrés :**
+RAS
+- **Prochaine étape :**
+   Continuer à composer le reste de mes événements sonores.
+
+### 01/12/2026
+
+- **Ce que j'ai fais :**
+  J'ai composé 2 autres événements sonores longs. J'ai mis au point une distinction entre le bruit de fond permanent, le bruit de fond temporaire superposé et le bruit ponctuel court. J'ai aussi modifié le github en le corrigeant et en ajoutant des précisions sur l'accrochage, la description du projet, la présentation, les références... En fin de journée j'ai installé les enceintes et avec Robin on a commencé à comprendre comment la spatialisation fonctionnait.
+- **Problèmes rencontrés :**
+  La spatialisation c'est compliqué à prendre en main, je me pose aussi la question de comment faire la monstration du projet. Les événements sonores ont un niveau de volume trop faible.
+- **Prochaine étape :**
+   Continuer à composer le reste de mes événements sonores.
 
 ### 27/11/2026
 
