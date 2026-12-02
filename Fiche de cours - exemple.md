@@ -117,6 +117,8 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 RAS
 - **Prochaine étape :**
    Continuer à composer le reste de mes événements sonores.
+- **Captures / liens :**
+![installation croquis](image/install.jpeg)
 
 ### 01/12/2026
 
@@ -144,6 +146,7 @@ RAS
   A part trouver des idées créatives, RAS.
 - **Prochaine étape :**
    Modifier mon script afin que l'animation soit coordonné avec le son et le temps réel. 
+![tableau-d'événements](image/tableau.jpeg)
 
 ### 25/11/2026
 
