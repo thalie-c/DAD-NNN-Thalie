@@ -137,6 +137,8 @@ RAS
   Je n'aurais peut-être pas de carte son à moi, sauf si je l'achète à temps, il va falloir que je l'emprunte au PAD ou à Elise Voet. 
 - **Prochaine étape :**
    Commencer à composer le reste de mes événements sonores.
+- **Captures / liens :**
+![installation croquis](image/unitysc.png)   
 
 ### 26/11/2026
 
