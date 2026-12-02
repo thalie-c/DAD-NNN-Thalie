@@ -69,7 +69,18 @@ Unity, installation, spatialisation quadriphonique et horloge réelle.
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
 Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'« écoute réduite » de Pierre Schaeffer. Le temps réel ajoute une exigence de présence : les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite. Cette rareté fait de l'attente une matière narrative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal à l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Le projet se situe ainsi entre jeu vidéo, installation sonore et fiction radiophonique.
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
-// 
+- Théorie du son
+R. Murray Schafer, Le Paysage sonore (1977) : le vocabulaire des sons de fond et des signaux, qui me sert à décrire l'habitacle comme un paysage sonore.
+Pierre Schaeffer, Traité des objets musicaux (1966) : l'« écoute réduite », qui fonde mon choix d'un récit sans voix intelligible.
+Michel Chion, L'Audio-vision (1990) : la notion de « vococentrisme », que mon projet cherche à renverser.
+- Art sonore et temps réel
+Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se superpose à l'espace réel du spectateur.
+Christian Marclay, The Clock (2010) : une œuvre synchronisée sur l'heure réelle, où la présence du spectateur à un moment donné compte.
+Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles.
+- Jeux et fiction interactive
+Proteus (Ed Key et David Kanaga, 2013) : un jeu contemplatif où le monde est musique.
+I Love Bees (2004) : une fiction sonore diffusée à heures précises par des cabines téléphoniques.
+
 
 
 ## Actions
