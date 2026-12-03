@@ -37,8 +37,8 @@
 
 - **Nom de projet** Rainy Car Ride
 - **Description du projet (environ 150 mots) :**
-Rainy Car Ride est un jeu vidéo contemplatif et narratif, presque entièrement sonore, qui se déroule en temps réel. Le joueur incarne un enfant assis à l'arrière d'une voiture conduite par ses parents, prisonnier d'un voyage sans fin : une boucle temporelle se réinitialise chaque jour à minuit. Tout passe par l'écoute : la pluie sur la carrosserie, le moteur, la radio, les bruits de la route et de l'habitacle.
-Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : un embouteillage vers 18h, l'enlèvement d'une vache par des extraterrestres, un ami qui téléphone en catastrophe. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.
+Rainy Car Ride est un jeu vidéo contemplatif et narratif, presque entièrement sonore, qui se déroule en temps réel. Le joueur incarne un enfant assis à l'arrière d'une voiture conduite par ses parents, prisonnier d'un voyage sans fin : une boucle temporelle se réinitialise chaque jour à minuit. Tout passe par l'écoute : la pluie sur la carrosserie, le moteur, la radio, les bruits de la route et de l'habitacle. </br>
+Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : un embouteillage vers 18h, l'enlèvement d'une vache par des extraterrestres, un ami qui téléphone en catastrophe. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
 Le projet prend la forme d'une installation sans écran : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle.
 
 
@@ -46,7 +46,7 @@ Le projet prend la forme d'une installation sans écran : le spectateur, assis a
 
 - **Les thématiques que je cherche à aborder sont la narration sonore et le temps réel**
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
-- La narration sonore est un sujet qui me plaît particulièrement car je trouve que c'est un moyen de médiation sous-utilisé dans le monde de l'art actuel. Je pense qu'un jeu vidéo sonore peut être autant immersif qu'un jeu majoritairement visuel et je pense aussi que l'image tend à reléguer la bande sonore au second plan. 
+- La narration sonore est un sujet qui me plaît particulièrement car je trouve que c'est un moyen de médiation sous-utilisé dans le monde de l'art actuel. Je pense qu'un jeu vidéo sonore peut être autant immersif qu'un jeu majoritairement visuel et je pense aussi que l'image tend à reléguer la bande sonore au second plan. </br>
 Parallèlement l’idée du temps réel et des événements disponibles seulement temporairement apporte un certain enjeu et une immersion supplémentaire. Le temps réel, en demandant au joueur d’être présent à des moments précis de la journée afin de découvrir l’ensemble des événements possibles, inscrit le jeu dans la vie réelle du joueur. 
 
 
@@ -58,7 +58,7 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 #### Outils et techniques
 
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
-  unity, c#, reaper, quadriphonie
+  unity, c#, Reaper, quadriphonie
 
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
   horloge réelle (System.DateTime), synchronisation animation/son/heure, spatialisation quadriphonique, conception sonore.
@@ -66,17 +66,18 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** \
-Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'« écoute réduite » de Pierre Schaeffer. Le temps réel ajoute une exigence de présence : les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite. Cette rareté fait de l'attente une matière narrative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal à l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Le projet se situe ainsi entre jeu vidéo, installation sonore et fiction radiophonique.  
+Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'« écoute réduite » de Pierre Schaeffer. Le temps réel ajoute une exigence de présence : les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite.</br> Cette rareté fait de l'attente une matière narrative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal à l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Le projet se situe ainsi entre jeu vidéo, installation sonore et fiction radiophonique. 
+
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
-  - Théorie du son
-R. Murray Schafer, Le Paysage sonore (1977) : le vocabulaire des sons de fond et des signaux, qui me sert à décrire l'habitacle comme un paysage sonore. \
-Pierre Schaeffer, Traité des objets musicaux (1966) : l'« écoute réduite », qui fonde mon choix d'un récit sans voix intelligible. \
-Michel Chion, L'Audio-vision (1990) : la notion de « vococentrisme », que mon projet cherche à renverser. \
-  - Art sonore et temps réel
-Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se superpose à l'espace réel du spectateur. \
-Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles. \
-  - Jeux et fiction interactive
-Proteus (Ed Key et David Kanaga, 2013) : un jeu contemplatif où le monde est musique. \
+  - Théorie du son</br>
+R. Murray Schafer, Le Paysage sonore (1977) : le vocabulaire des sons de fond et des signaux, qui me sert à décrire l'habitacle comme un paysage sonore. </br>
+Pierre Schaeffer, Traité des objets musicaux (1966) : l'« écoute réduite », qui fonde mon choix d'un récit sans voix intelligible. </br>
+Michel Chion, L'Audio-vision (1990) : la notion de « vococentrisme », que mon projet cherche à renverser. </br>
+  - Art sonore et temps réel</br>
+Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se superpose à l'espace réel du spectateur. </br>
+Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles. </br>
+  - Jeux et fiction interactive </br>
+Proteus (Ed Key et David Kanaga, 2013) : un jeu contemplatif où le monde est musique. </br>
 I Love Bees (2004) : une fiction sonore diffusée à heures précises par des cabines téléphoniques.
 
 
@@ -91,9 +92,18 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
 Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Eventuellement je pourrais apporter un énorme ours en peluche pour rendre explicite le fait que l'on soit un enfant.
-### Contribution au logiciel
+### Processus de création sonore
 
-// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
+Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effet sonore sur pixabay, la sonotheque, youtube etc... pour ensuite les retravaillé systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai au préalablement installer sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
+Pour composer le tout j'utilise Reaper afin de superposer mes différentes sources audios, les retravailler, retravailler les volumes, ajouter des effets etc...
+![screenshots-1(debutdetravail)](image/1.png)
+
+Intégration de différentes sources audio.
+
+![tableau-d'événements](image/2.png)
+
+évenement sonore de base destiné à être jouer en boucle.
+
 
 
 
