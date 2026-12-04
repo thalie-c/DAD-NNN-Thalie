@@ -38,7 +38,7 @@
 - **Nom de projet** Rainy Car Ride
 - **Description du projet (environ 150 mots) :**
 Rainy Car Ride est un jeu vidéo contemplatif et narratif, presque entièrement sonore, qui se déroule en temps réel. Le joueur incarne un enfant assis à l'arrière d'une voiture conduite par ses parents, prisonnier d'un voyage sans fin : une boucle temporelle se réinitialise chaque jour à minuit. Tout passe par l'écoute : la pluie sur la carrosserie, le moteur, la radio, les bruits de la route et de l'habitacle. </br>
-Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : un embouteillage vers 18h, l'enlèvement d'une vache par des extraterrestres, un ami qui téléphone en catastrophe. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
+Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : une voiture qui les double à toute vitesse, une radio qui capte autre chose que des stations, un papillon géant qui passe devant la vitre.. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
 Le projet prend la forme d'une installation sans écran : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle.
 
 
