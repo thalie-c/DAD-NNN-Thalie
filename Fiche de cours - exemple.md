@@ -17,6 +17,7 @@
 
 ### Compétences
 
+
 **CODE CRÉATIF**
 
 **GIT ET VERSIONING**
@@ -27,7 +28,15 @@
 
 **PRÉSENTATION ET ARGUMENTATION**
 
+Code créatif : programmation en C# sous Unity d'un système qui lit l'horloge de l'ordinateur et déclenche, à heures précises, des sons spatialisés et animés, avec un mode de démonstration au clavier prévu pour le rendu. </br>
 
+Git et versioning : projet Unity, bandes sonores et fiche versionnés sur GitHub (plus de quarante commits), avec un suivi quotidien dans le journal de bord.</br>
+
+Interactivité et rendu temps réel : synchronisation de l'horloge réelle, du son et de l'animation des sources sonores. Un événement rejoint en cours de route démarre au bon endroit du son et de la trajectoire.</br>
+
+Installation et mise en espace : quatre haut-parleurs disposés autour d'un siège, sortie quadriphonique depuis Unity, réglage des volumes par un audio mixer.</br>
+
+Présentation et argumentation : parti pris argumenté (Schaeffer, Chion, Schafer, ASMR), glossaire ASMR publié en ligne, documentation du processus dans la fiche et le journal.
 
 ## Projets
 
@@ -54,6 +63,7 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 - L'écoute réduite, théorisée par Pierre Schaeffer dans son "Traité des objets musicaux" de 1966, consiste à écouter un son pour lui-même, en mettant de côté sa cause (sa source) et son sens (ce qu'il signifie). Cette démarche permet d'isoler ce que Schaeffer appelle l'objet sonore.
 - Le choix de renoncer à la voix enregistrée est un parti pris artistique avant d'être une contrainte de production. Dans l'audiovisuel, la voix occupe presque toujours le centre : Michel Chion parle de "vococentrisme" pour décrire cette hiérarchie qui relègue le reste du son au rang de décor. En laissant le récit passer par les bruits, les textures et la musique, Rainy Car Ride renverse cette hiérarchie et demande au joueur une écoute proche de ce que Pierre Schaeffer appelait l'"écoute réduite", attentive au son lui-même plutôt qu'à son sens. Ce choix s'accorde aussi au point de vue du projet :  un enfant à l'arrière d'une voiture ne comprend pas tout ce que disent les adultes, il en perçoit surtout le ton, le rythme, l'inquiétude. Les voix peuvent exister comme matière sonore, sans mots intelligibles, et le récit se construit alors dans l'espace laissé à l'imagination du joueur.
 - L'ASMR, que je pratique et que j'ai étudiée, irrigue Rainy Car Ride par ses matériaux (sons doux, répétitifs, rapprochés) et par sa fonction : la voiture devient une capsule où le son enveloppe l'enfant comme un cocon, entre peur et protection. Le jeu suit un glissement du réalisme vers l'onirisme à mesure que la nuit approche, et la boucle de minuit rejoue celle du sommeil. À rebours de l'économie de l'attention, le projet demande une écoute lente et sans informations à retenir.
+- Pour que la parole reste présente sans être intelligible, je m'appuie sur le masquage : un bruit large bande recouvre les fréquences de la voix, et il ne reste de la conversation des parents que son rythme et son ton. Cette idée prolonge les Environments d'Irv Teibel, où le bruit blanc naturel était proposé pour apaiser.
  
 
 #### Outils et techniques
@@ -77,6 +87,11 @@ Michel Chion, L'Audio-vision (1990) : la notion de « vococentrisme », que mon 
   - Art sonore et temps réel</br>
 Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se superpose à l'espace réel du spectateur. </br>
 Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles. </br>
+Irv Teibel, Environments (1969-1979) : onze disques d'enregistrements de sons naturels vendus pour leurs effets psychologiques, précurseurs de la capsule sonore apaisante.</br>
+Phaune Radio et Floriane Pochon (Earigami, créations avec Alain Damasio) : formes sonores courtes et fiction radiophonique, références pour mes événements-capsules.</br>
+Valentina Tanni, Vibes lore core : esthétique de l'évasion numérique (Audimat) : les esthétiques d'internet et l'idée du cocon numérique.
+Design Museum, Weird Sensation Feels Good : The World of ASMR (Londres, 2022) : première exposition internationale consacrée à l'ASMR.</br>
+Paris ASMR et le Louvre, Alone in the Louvre (2019) : une visite nocturne presque sans parole, portée par les sons ambiants et les pas.</br>
   - Jeux et fiction interactive </br>
 Proteus (Ed Key et David Kanaga, 2013) : un jeu contemplatif où le monde est musique. </br>
 I Love Bees (2004) : une fiction sonore diffusée à heures précises par des cabines téléphoniques.
@@ -112,11 +127,9 @@ Intégration de différentes sources audio.
 
 ### Planning de travail
 
-- Planning des étapes clés du projet :
-  - **Étape 1 :** Première semaine du 23 novembre; collections de projet artistique dans le thème de mon projet. Recherche sur leurs enjeux et techniques utilisées.
-    
-  - **Étape 2 :** Seconde semaine du 30 novembre; Développement de l'écriture de l'histoire et codage des événements, du jeu.
-  - **Étape 3 :** Dernière semaine du 7 décembre; création sonore des événements et de l'installation physique.
+- Étape 1, semaine du 23 novembre : recherche de références et de techniques. Réalisée.
+- Étape 2, semaine du 30 novembre : écriture des événements, programmation de l'horloge réelle, synchronisation du son, de l'animation et de l'espace, audio mixer, début de la composition sonore. Réalisée en grande partie.
+- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit (lundi 7) ; calibration de la quadriphonie, mixage et tests avec des spectateurs (mardi 8 et mercredi 9) ; finalisation de la fiche et sauvegarde (jeudi 10) ; installation et rendu (vendredi 11).
 
 
 
@@ -124,10 +137,19 @@ Intégration de différentes sources audio.
 
 // Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
 
+Comment présenter à un jury un projet dont les événements dépendent de l'heure ? Je prévois un mode de démonstration au clavier qui permet de passer d'un événement à l'autre : est-ce suffisant, ou faut-il aussi montrer le fonctionnement en temps réel ?
+Le niveau d'abstraction de mes sons vous semble-t-il juste ? Certains ne sont plus identifiables et risquent de perdre leur pouvoir d'évocation.
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 04/12/2026
+- **Ce que j'ai fait :**
+ Suivi avec ma professeure de théorie, qui m'a conseillé d'aller plus loin dans l'abstrait et d'intégrer ma pratique de l'ASMR, avec plusieurs références (Irv Teibel, Phaune Radio, Valentina Tanni). J'ai composé la base sonore, la pluie, la voiture qui double, le papillon et la radio, et commencé la réinitialisation de minuit.
+- **Problèmes rencontrés :**
+Certains sons sont devenus tellement abstraits qu'on ne les identifie plus, ce qui réduit leur pouvoir d'évocation. J'ai aussi l'impression d'être en retard sur ma liste d'événements.
+- **Prochaine étape :**
+ Trouver le seuil entre abstraction et évocation (garder le rythme et le mouvement des sons), terminer la réinitialisation, et calibrer la quadriphonie à l'école le mardi 8.
 
 ### 02/12/2026
 
