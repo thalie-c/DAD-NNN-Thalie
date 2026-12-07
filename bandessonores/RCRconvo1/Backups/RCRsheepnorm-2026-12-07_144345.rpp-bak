@@ -1,0 +1,476 @@
+<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796651025 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3199 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 0
+  ZOOM 3.30806046531031 0 0
+  VZOOMEX 6 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE ""
+  RENDER_PATTERN ""
+  RENDER_FMT 0 2 0
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 284.60195833333336
+  SELECTION2 0 284.60195833333336
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {51D4E5D5-8C22-4646-9F47-AAE954CE86C6}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {D40A3542-D5A7-7243-AE26-9A6272F9D6E1}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1
+  RULERLANE 2 8 "" 0 -1
+  <PROJBAY
+  >
+  <TRACK {A440DCD3-1929-AD4D-BF6D-321D15C41EF6}
+    NAME universfield-sheep-bleat-122256
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A440DCD3-1929-AD4D-BF6D-321D15C41EF6}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {A988BCBE-9281-E044-88FB-1D5289F29CA7}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.31104826827022 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 1 5088 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A988BCBE-9281-E044-88FB-1D5289F29CA7}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 59 270 927 621
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VSTi: ReaSamplOmatic5000 (Cockos)" reasamplomatic.vst.dylib 0 "" 1920167789<56535472736F6D72656173616D706C6F> ""
+        bW9zcu5e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABOAQAAAQAAAAAAEAA=
+        L1VzZXJzL2NyZXVzZXRlbWVyeS9Eb3dubG9hZHMvdW5pdmVyc2ZpZWxkLXNoZWVwLWJsZWF0LTEyMjI1Ni5tcDMAAAAAwOOg7j8AAAAAAADgPwAAAAAAAPA/AAAAAAAA
+        AAAAAAAAAADwP5qZmZmZmbE/zczMzMzM6z8AAAAAAAAAABzHcRzHcdw/Ka1XuWe0tT9Zfm8JKPfNPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA
+        4D8CAAAAAAAAAAAAAAAAAAAAAADwP0AAAABVVVVVVVXFP/////8IBAKBQCCAPwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM6k
+        ISEaZZA/AAAAAAAA8D/8qfHSTWIwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {7E538980-5374-5E4C-B482-429F54CC8BBA}
+      WAK 0 0
+    >
+  >
+  <TRACK {F03A6B91-A4CE-AE4A-835B-A62E636A5F31}
+    NAME freesound_community-sheep-bells-30542
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F03A6B91-A4CE-AE4A-835B-A62E636A5F31}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 16
+      SNAPOFFS 0
+      LENGTH 26.44897916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 4.77123120454424 0 1 0 0 0
+      FADEOUT 1 1.51743532241773 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5BEAE8E3-1DFD-E541-A1D9-032B61E5F0C8}
+      IID 919
+      NAME freesound_community-sheep-bells-30542.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {AB371821-3D11-8F44-9DEB-659F912AD7E9}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-sheep-bells-30542.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 58
+      SNAPOFFS 0
+      LENGTH 26.44897916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 7.06282715541063 0 1 0 0 0
+      FADEOUT 1 1.82224327211937 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {931F8A75-CDE2-2541-8458-5BC3E9E888D2}
+      IID 922
+      NAME freesound_community-sheep-bells-30542.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D86AC0BD-06D4-3348-944E-5D0BDA07DAC5}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-sheep-bells-30542.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 108
+      SNAPOFFS 0
+      LENGTH 26.44897916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.95082700684506 0 1 0 0 0
+      FADEOUT 1 4.47605449705529 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {480D8832-00DE-A743-8853-2BDD3ED534AF}
+      IID 923
+      NAME freesound_community-sheep-bells-30542.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6B226AAE-3271-9349-910F-784C106D84BF}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-sheep-bells-30542.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 156
+      SNAPOFFS 0
+      LENGTH 26.44897916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.95082700684506 0 1 0 0 0
+      FADEOUT 1 4.47605449705529 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6C40A2AD-2C91-F440-BC23-365862A81871}
+      IID 925
+      NAME freesound_community-sheep-bells-30542.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D2BE49FF-5D05-2C45-870B-B6B0075B174E}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-sheep-bells-30542.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 222
+      SNAPOFFS 0
+      LENGTH 26.44897916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.95082700684506 0 1 0 0 0
+      FADEOUT 1 4.47605449705529 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A70DFEB7-A29D-1D47-9AB7-7BA7CA9704CC}
+      IID 926
+      NAME freesound_community-sheep-bells-30542.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7763711E-55AD-1D44-9163-FEB03390C11A}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-sheep-bells-30542.mp3" 1
+      >
+    >
+  >
+  <TRACK {04EF8012-55AC-1541-9BF1-AA18ED595B26}
+    NAME freesound_community-flock-of-sheep-pass-by-74238
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {04EF8012-55AC-1541-9BF1-AA18ED595B26}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 20
+      SNAPOFFS 0
+      LENGTH 50.04195833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {13AAC9E2-B7BC-944B-9D37-409B2EF8477F}
+      IID 920
+      NAME freesound_community-flock-of-sheep-pass-by-74238.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E8DF52D4-C76C-6B47-B9BA-F0D75D060C6F}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-flock-of-sheep-pass-by-74238.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 82
+      SNAPOFFS 0
+      LENGTH 50.04195833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D2AEE781-BB92-CE46-BA5F-9CF5AE514706}
+      IID 924
+      NAME freesound_community-flock-of-sheep-pass-by-74238.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {FA7C7925-359D-1E48-B2ED-4332695D945E}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-flock-of-sheep-pass-by-74238.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 148
+      SNAPOFFS 0
+      LENGTH 50.04195833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1.1 0 10.04195833333333 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {60E371D7-7B3D-694B-855D-583983A44A51}
+      IID 927
+      NAME freesound_community-flock-of-sheep-pass-by-74238.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {975877B0-F8BE-E749-87C6-910BEF23EFA8}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-flock-of-sheep-pass-by-74238.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 188
+      SNAPOFFS 0
+      LENGTH 50.04195833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 10.04195833333333 1 1 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 1
+      IGUID {2B9D57AC-37B9-1C47-BDE9-0F01AA10C521}
+      IID 928
+      NAME freesound_community-flock-of-sheep-pass-by-74238.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9EB8F0F5-C5EF-EA4A-A691-38C17359EAB3}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-flock-of-sheep-pass-by-74238.mp3" 1
+      >
+    >
+  >
+  <TRACK {86DEC5A0-CA4E-224B-8ED0-8BFDA09E422A}
+    NAME freesound_community-encounter-with-sheeps-and-goats-transhumance-jasse-du-play-vercors-18112
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.36508838063238 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {86DEC5A0-CA4E-224B-8ED0-8BFDA09E422A}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 284.60195833333336
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {82B7045F-6C31-3B4F-B63B-FDC051B310EB}
+      IID 921
+      NAME freesound_community-encounter-with-sheeps-and-goats-transhumance-jasse-du-play-vercors-18112.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 4
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C43B1DDF-5D2D-0243-90E0-BA3DE5186843}
+      <SOURCE MP3
+        FILE "/Users/creusetemery/Downloads/freesound_community-encounter-with-sheeps-and-goats-transhumance-jasse-du-play-vercors-18112.mp3" 1
+      >
+    >
+  >
+>

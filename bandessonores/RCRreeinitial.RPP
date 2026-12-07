@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796374087 0
+<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796631716 0
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -19,7 +19,7 @@
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 0
+  CURSOR 3.72676034850676
   ZOOM 8.31821665496175 0 0
   VZOOMEX 6 181
   USE_REC_CFG 0
@@ -33,7 +33,7 @@
   >
   <APPLYFX_CFG
   >
-  RENDER_FILE "/Users/creusetemery/Documents/esad/2026-2027/vr/nnnBasevoitureloop.mp3"
+  RENDER_FILE "/Users/creusetemery/Documents/GitHub/DAD-NNN-Thalie/bandessonores/RCRreinitial.mp3"
   RENDER_FMT 0 2 44100
   RENDER_1X 0
   RENDER_RANGE 1 0 0 0 1000
@@ -1397,7 +1397,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 64
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -1464,7 +1464,7 @@
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
     FIXEDLANES 9 0 0 0 0
     LANEREC -1 -1 -1 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 64
     TRACKHEIGHT 0 0 0 0 0 0 0

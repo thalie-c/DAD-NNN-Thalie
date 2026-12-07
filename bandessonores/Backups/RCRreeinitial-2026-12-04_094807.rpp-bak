@@ -1,0 +1,1519 @@
+<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796374087 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3455 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 0
+  ZOOM 8.31821665496175 0 0
+  VZOOMEX 6 181
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 1
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE "/Users/creusetemery/Documents/esad/2026-2027/vr/nnnBasevoitureloop.mp3"
+  RENDER_FMT 0 2 44100
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    bDNwbYAAAAAAAAAAAgAAAP////8EAAAAgAAAAAAAAAA=
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 32.76146815324406
+  SELECTION2 0 32.76146815324406
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 0.72459208542817 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {51D4E5D5-8C22-4646-9F47-AAE954CE86C6}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {D40A3542-D5A7-7243-AE26-9A6272F9D6E1}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1
+  RULERLANE 2 8 "" 0 -1
+  <PROJBAY
+  >
+  <TRACK {A6B307BD-00EA-DC4F-A90F-86A21C3A90EA}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 2.40394849848372 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 5088 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A6B307BD-00EA-DC4F-A90F-86A21C3A90EA}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 58 489 724 393
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3i: Studio Instrument Collection (Akai Professional)" "Studio Instrument Collection.vst3" 0 "" 1215015437{ABCDEF019182FAEB53564B5853564B58} ""
+        DaprSO5e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAAAiBAAAAQAAAP//AAA=
+        EgQAAAEAAAACAAAAkAIAAAAAAABPUHgtNAAvTGlicmFyeS9BcHBsaWNhdGlvbiBTdXBwb3J0L0FrYWkvU3R1ZGlvIEluc3RydW1lbnQgQ29sbGVjdGlvbi9QcmVzZXRz
+        L0FJUiBNdXNpYyBUZWNobm9sb2d5IC0gTVBDIC0gT1B4LTQvUHJlc2V0cy8wNTY3LUZYLVN1cmZzIFVwLnhwbAAAAAEAAAAAAAAAAQAAAAEAAAAAAAAARlgAL0xpYnJh
+        cnkvQXBwbGljYXRpb24gU3VwcG9ydC9Ba2FpL01QQy9Db250ZW50L2NvbS5ha2FpcHJvLm1wYy5leHBhbnNpb24ubXBjYmVhdHNwcm9kdWNlcmtpdHMvVHJhcC1LaXQt
+        VVIgVFQgMTM2LnhwbQAAAAAAAAAAAAAAAAAAAE1hY3JvIDEAwvVoP01hY3JvIDIA16PwPk1hY3JvIDMAexQuP01hY3JvIDQAPQpXP01hY3JvIDUAZmbmPk1hY3JvIDYA
+        KVyPPU1hY3JvIDcAZmbmPk1hY3JvIDgApHC9PgAAAAAAAAAAAAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/
+        AAAAP4/CNT+PwjU/H4UrP2ZmJj+4HkU/PQoXP+xRuD5cjwI/zczMPo/C9T4fhSs/9igcP+xRuD6F69E+hevRPj0KFz8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD/KjP8+
+        R+H6PgQCAT8AAAA/AAAAP1yPAj/4+/0+AAAAPwAAAD8AAAA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD+Z2X8/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/
+        AACAPwAAgD96BQAAAQAAABYDAAABAAAABgAAAAAAAABQYWRzQnJvd3Nlcjo6RmlsdGVyUGFuZWw6OkFjdGl2ZVRhYgABBQVBbGwAUGFkc0Jyb3dzZXI6OkZpbHRlclBh
+        bmVsOjpBbGxUYWI6OkV4cGFuc2lvbnM6OkV4cGFuZGVkAAEBAlBhZHNCcm93c2VyOjpGaWx0ZXJQYW5lbDo6QWxsVGFiOjpHZW5yZTo6RXhwYW5kZWQAAQECUGFkc0Jy
+        b3dzZXI6OkZpbHRlclBhbmVsOjpBbGxUYWI6OlR5cGU6OkV4cGFuZGVkAAEBAmlzUGx1Z2luTWlzc2luZ05vdGlmaWNhdGlvblBvcHVwVmlzaWJsZQABAQNtaXNzaW5n
+        UGx1Z2luTmFtZXNMaXN0AAEEBVtdAAEAAAAAAAAAAAAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAQFCeXBhc3MAAQEDAB0AAAAAAAAASlVDRVByaXZhdGVEYXRhAAAAAAAA
+        AAA=
+        AAAAAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {5A0BAB03-DA49-A447-A79B-AA65B469E982}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 0.00001
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1C62D0B9-B667-964A-87FC-35FEC6FB62F4}
+      IID 691
+      NAME 01-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS -0.00002267573696 -0.00004535147392
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {AA97723D-514D-DB42-A786-36E22B8C4AC7}
+      RECPASS 6
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {4B1A653F-AC60-1144-A2B1-2E3B7BBC3A15}
+        E 0 e0 03 07
+        E 0 e0 08 07
+        E 0 e0 12 07
+        E 0 e0 1c 07
+        E 0 e0 26 07
+        E 0 e0 30 07
+        E 0 e0 3a 07
+        E 0 e0 3f 07
+        E 0 e0 49 07
+        E 0 e0 53 07
+        E 0 90 39 2f
+        E 0 90 3e 2a
+        E 4 e0 7f 07
+        E 2 e0 09 08
+        E 1 e0 31 08
+        E 2 e0 4a 08
+        E 2 e0 5e 08
+        E 2 e0 77 08
+        E 2 e0 0b 09
+        E 2 e0 28 09
+        E 2 e0 4b 09
+        E 2 e0 69 09
+        E 2 e0 78 09
+        E 2 e0 16 0a
+        E 2 e0 2f 0a
+        E 2 e0 42 0a
+        E 2 e0 65 0a
+        E 7 e0 3a 0b
+        E 1 e0 58 0b
+        E 2 e0 66 0b
+        E 3 e0 7a 0b
+        E 1 e0 18 0c
+        E 2 e0 27 0c
+        E 2 e0 45 0c
+        E 2 e0 59 0c
+        E 2 e0 68 0c
+        E 2 e0 06 0d
+        E 2 e0 0f 0d
+        E 2 e0 1e 0d
+        E 2 e0 28 0d
+        E 2 e0 3c 0d
+        E 2 e0 50 0d
+        E 7 e0 07 0e
+        E 2 e0 11 0e
+        E 2 e0 16 0e
+        E 1 e0 3d 0e
+        E 3 e0 4c 0e
+        E 2 e0 56 0e
+        E 2 e0 6a 0e
+        E 1 e0 7e 0e
+        E 2 e0 0d 0f
+        E 2 e0 17 0f
+        E 2 e0 2b 0f
+        E 2 e0 3f 0f
+        E 3 e0 49 0f
+        E 2 e0 57 0f
+        E 2 e0 61 0f
+        E 6 e0 0e 10
+        E 3 e0 18 10
+        E 2 e0 22 10
+        E 2 e0 2c 10
+        E 2 e0 36 10
+        E 2 e0 40 10
+        E 2 e0 45 10
+        E 2 e0 4f 10
+        E 1 e0 6d 10
+        E 3 e0 77 10
+        E 1 e0 05 11
+        E 2 e0 0f 11
+        E 2 e0 23 11
+        E 2 e0 2d 11
+        E 2 e0 37 11
+        E 6 e0 50 11
+        E 1 e0 64 11
+        E 2 e0 6e 11
+        E 2 e0 78 11
+        E 2 e0 07 12
+        E 2 e0 11 12
+        E 2 e0 24 12
+        E 2 e0 33 12
+        E 2 e0 3d 12
+        E 2 e0 51 12
+        E 2 e0 5b 12
+        E 2 e0 6f 12
+        E 2 e0 74 12
+        E 2 e0 7e 12
+        E 3 e0 12 13
+        E 6 e0 26 13
+        E 1 e0 35 13
+        E 3 e0 3f 13
+        E 2 e0 49 13
+        E 1 e0 52 13
+        E 2 e0 66 13
+        E 2 e0 7f 13
+        E 3 e0 09 14
+        E 2 e0 13 14
+        E 2 e0 27 14
+        E 2 e0 36 14
+        E 2 e0 40 14
+        E 2 e0 4a 14
+        E 2 e0 5e 14
+        E 2 e0 6d 14
+        E 6 e0 2d 15
+        E 1 e0 41 15
+        E 2 e0 5f 15
+        E 2 e0 78 15
+        E 2 e0 16 16
+        E 2 e0 24 16
+        E 2 e0 38 16
+        E 2 e0 4c 16
+        E 2 e0 56 16
+        E 2 e0 79 16
+        E 2 e0 0d 17
+        E 2 e0 30 17
+        E 2 e0 43 17
+        E 2 e0 52 17
+        E 2 e0 66 17
+        E 7 e0 1d 18
+        E 1 e0 31 18
+        E 2 e0 45 18
+        E 2 e0 5e 18
+        E 2 e0 7b 18
+        E 2 e0 14 19
+        E 2 e0 41 19
+        E 2 e0 69 19
+        E 2 e0 0c 1a
+        E 2 e0 1f 1a
+        E 2 e0 4c 1a
+        E 2 e0 6a 1a
+        E 2 e0 03 1b
+        E 2 e0 2b 1b
+        E 2 e0 43 1b
+        E 7 e0 4f 1c
+        E 1 e0 62 1c
+        E 2 e0 19 1d
+        E 2 e0 46 1d
+        E 2 e0 5a 1d
+        E 2 e0 69 1d
+        E 2 e0 24 1e
+        E 2 e0 51 1e
+        E 2 e0 74 1e
+        E 2 e0 7e 1e
+        E 2 e0 2b 1f
+        E 2 e0 57 1f
+        E 2 e0 7f 1f
+        E 2 e0 22 20
+        E 2 e0 58 20
+        E 6 e0 06 22
+        E 2 e0 2e 22
+        E 2 e0 5b 22
+        E 2 e0 79 22
+        E 2 e0 1c 23
+        E 2 e0 39 23
+        E 2 e0 66 23
+        E 2 e0 1d 24
+        E 2 e0 49 24
+        E 2 e0 00 25
+        E 2 e0 37 25
+        E 2 e0 6e 25
+        E 2 e0 1f 26
+        E 2 e0 38 26
+        E 2 e0 6a 26
+        E 6 e0 0e 28
+        E 2 e0 44 28
+        E 2 e0 71 28
+        E 2 e0 19 29
+        E 2 e0 55 29
+        E 2 e0 06 2a
+        E 2 e0 3d 2a
+        E 2 e0 60 2a
+        E 2 e0 0c 2b
+        E 2 e0 48 2b
+        E 2 e0 7f 2b
+        E 2 e0 35 2c
+        E 2 e0 6c 2c
+        E 2 e0 19 2d
+        E 2 e0 5a 2d
+        E 6 e0 11 2f
+        E 2 e0 3e 2f
+        E 2 e0 75 2f
+        E 2 e0 27 30
+        E 2 e0 5d 30
+        E 2 e0 14 31
+        E 2 e0 5e 31
+        E 2 e0 15 32
+        E 2 e0 65 32
+        E 2 e0 2f 33
+        E 2 e0 66 33
+        E 2 e0 13 34
+        E 2 e0 44 34
+        E 2 e0 67 34
+        E 2 e0 1e 35
+        E 6 e0 29 36
+        E 2 e0 4c 36
+        E 2 e0 78 36
+        E 2 e0 43 37
+        E 2 e0 04 38
+        E 2 e0 4e 38
+        E 2 e0 05 39
+        E 2 e0 59 39
+        E 2 e0 06 3a
+        E 2 e0 3d 3a
+        E 2 e0 69 3a
+        E 2 e0 2a 3b
+        E 2 e0 61 3b
+        E 2 e0 09 3c
+        E 2 e0 35 3c
+        E 6 e0 19 3d
+        E 2 e0 23 3d
+        E 3 e0 2d 3d
+        E 7 e0 36 3d
+        E 5 e0 40 3d
+        E 2 e0 4a 3d
+        E 23 e0 4f 3d
+        E 6 e0 59 3d
+        E 63 e0 63 3d
+        E 16 e0 6d 3d
+        E 8 e0 77 3d
+        E 58 e0 01 3e
+        E 21 e0 0b 3e
+        E 1 e0 10 3e
+        E 16 e0 1a 3e
+        E 0 80 39 00
+        E 0 80 39 00
+        E 20 e0 24 3e
+        E 31 e0 2e 3e
+        E 5 e0 38 3e
+        E 18 e0 42 3e
+        E 5 e0 47 3e
+        E 28 e0 51 3e
+        E 6 e0 5a 3e
+        E 4 e0 64 3e
+        E 9 e0 6e 3e
+        E 2 80 3e 00
+        E 0 80 3e 00
+        E 3 e0 78 3e
+        E 5 e0 02 3f
+        E 22 e0 07 3f
+        E 12 e0 11 3f
+        E 18 e0 1b 3f
+        E 3 e0 25 3f
+        E 25 e0 2f 3f
+        E 53 e0 39 3f
+        E 19 e0 3e 3f
+        E 26 e0 48 3f
+        E 49 e0 52 3f
+        E 39 e0 5c 3f
+        E 222 e0 66 3f
+        E 139 e0 70 3f
+        E 462 e0 7a 3f
+        E 270 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {B264ABC0-81BA-4241-86D4-2B5ADAA11E88}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 17
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+    <ITEM
+      POSITION 0.87502409661875
+      SNAPOFFS 0
+      LENGTH 20.94396979392646
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 11.63457965504195 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7C32F4DE-FEAF-5A49-8242-E6A7311B5886}
+      IID 690
+      NAME 01-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0860BE8B-9A5D-FF4A-9EAF-946F85D09C40}
+      RECPASS 5
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {81104CA2-3E72-CC41-A801-ED1AC57C5E7F}
+        E 15521 90 3c 1b
+        E 0 90 3c 1b
+        E 39 90 39 13
+        E 0 90 39 13
+        E 56 90 35 0e
+        E 0 90 35 0e
+        E 10739 90 40 27
+        E 0 90 40 27
+        E 6527 90 38 08
+        E 0 90 38 08
+        E 380 80 40 00
+        E 0 80 40 00
+        E 814 80 35 00
+        E 0 80 35 00
+        E 425 80 3c 00
+        E 0 80 3c 00
+        E 7 80 39 00
+        E 0 80 39 00
+        E 1686 90 39 2f
+        E 0 90 39 2f
+        E 18 90 3e 2a
+        E 0 90 3e 2a
+        E 205 80 38 00
+        E 0 80 38 00
+        E 2488 e0 1f 40
+        E 15 e0 73 41
+        E 2 e0 7e 41
+        E 2 e0 13 42
+        E 2 e0 33 42
+        E 2 e0 5d 42
+        E 2 e0 72 42
+        E 2 e0 07 43
+        E 2 e0 27 43
+        E 2 e0 47 43
+        E 2 e0 71 43
+        E 2 e0 06 44
+        E 2 e0 1c 44
+        E 2 e0 41 44
+        E 2 e0 60 44
+        E 2 e0 6b 44
+        E 6 e0 4a 45
+        E 2 e0 6a 45
+        E 2 e0 7f 45
+        E 2 e0 1f 46
+        E 2 e0 34 46
+        E 2 e0 49 46
+        E 2 e0 54 46
+        E 2 e0 69 46
+        E 2 e0 7e 46
+        E 2 e0 13 47
+        E 2 e0 1e 47
+        E 2 e0 33 47
+        E 2 e0 3e 47
+        E 2 e0 53 47
+        E 1 e0 68 47
+        E 7 e0 13 48
+        E 2 e0 1d 48
+        E 2 e0 28 48
+        E 2 e0 3d 48
+        E 2 e0 52 48
+        E 2 e0 67 48
+        E 3 e0 72 48
+        E 2 e0 7c 48
+        E 2 e0 07 49
+        E 3 e0 12 49
+        E 2 e0 27 49
+        E 2 e0 31 49
+        E 2 e0 3c 49
+        E 2 e0 47 49
+        E 6 e0 66 49
+        E 6 e0 71 49
+        E 2 e0 06 4a
+        E 4 e0 11 4a
+        E 8 e0 1b 4a
+        E 3 e0 26 4a
+        E 3 e0 30 4a
+        E 8 e0 46 4a
+        E 2 e0 50 4a
+        E 2 e0 5b 4a
+        E 6 e0 65 4a
+        E 4 e0 70 4a
+        E 2 e0 7b 4a
+        E 2 e0 05 4b
+        E 3 e0 10 4b
+        E 2 e0 2a 4b
+        E 2 e0 35 4b
+        E 3 e0 3f 4b
+        E 6 e0 5f 4b
+        E 3 e0 6a 4b
+        E 2 e0 74 4b
+        E 2 e0 7f 4b
+        E 2 e0 1f 4c
+        E 3 e0 29 4c
+        E 2 e0 3f 4c
+        E 2 e0 49 4c
+        E 2 e0 54 4c
+        E 2 e0 5e 4c
+        E 2 e0 69 4c
+        E 2 e0 73 4c
+        E 2 e0 09 4d
+        E 2 e0 13 4d
+        E 6 e0 3e 4d
+        E 2 e0 48 4d
+        E 2 e0 5d 4d
+        E 2 e0 73 4d
+        E 2 e0 08 4e
+        E 2 e0 1d 4e
+        E 2 e0 27 4e
+        E 1 e0 32 4e
+        E 3 e0 52 4e
+        E 1 e0 5c 4e
+        E 2 e0 07 4f
+        E 2 e0 11 4f
+        E 3 e0 1c 4f
+        E 2 e0 27 4f
+        E 2 e0 31 4f
+        E 6 e0 5c 4f
+        E 1 e0 66 4f
+        E 3 e0 71 4f
+        E 2 e0 7b 4f
+        E 2 e0 06 50
+        E 2 e0 26 50
+        E 3 e0 30 50
+        E 2 e0 3b 50
+        E 3 e0 45 50
+        E 2 e0 50 50
+        E 5 e0 5b 50
+        E 9 e0 70 50
+        E 7 e0 7a 50
+        E 52 e0 05 51
+        E 230 e0 10 51
+        E 4 e0 1a 51
+        E 2 e0 25 51
+        E 2 e0 2f 51
+        E 2 e0 44 51
+        E 2 e0 4f 51
+        E 2 e0 64 51
+        E 2 e0 6f 51
+        E 2 e0 14 52
+        E 2 e0 29 52
+        E 2 e0 34 52
+        E 2 e0 49 52
+        E 2 e0 53 52
+        E 2 e0 73 52
+        E 2 e0 08 53
+        E 2 e0 1e 53
+        E 6 e0 72 53
+        E 2 e0 12 54
+        E 2 e0 27 54
+        E 2 e0 52 54
+        E 2 e0 71 54
+        E 2 e0 1c 55
+        E 2 e0 3b 55
+        E 2 e0 66 55
+        E 2 e0 7b 55
+        E 2 e0 1b 56
+        E 2 e0 3b 56
+        E 2 e0 5a 56
+        E 2 e0 70 56
+        E 2 e0 05 57
+        E 2 e0 1a 57
+        E 6 e0 0e 58
+        E 2 e0 2e 58
+        E 2 e0 63 58
+        E 2 e0 13 59
+        E 2 e0 32 59
+        E 2 e0 67 59
+        E 2 e0 12 5a
+        E 2 e0 51 5a
+        E 2 e0 7c 5a
+        E 2 e0 26 5b
+        E 2 e0 70 5b
+        E 2 e0 25 5c
+        E 2 e0 65 5c
+        E 2 e0 24 5d
+        E 2 e0 59 5d
+        E 6 e0 0d 5f
+        E 2 e0 38 5f
+        E 2 e0 7c 5f
+        E 2 e0 46 60
+        E 2 e0 11 61
+        E 2 e0 65 61
+        E 2 e0 2f 62
+        E 2 e0 6f 62
+        E 2 e0 2f 63
+        E 2 e0 59 63
+        E 2 e0 0e 64
+        E 2 e0 4d 64
+        E 2 e0 0d 65
+        E 2 e0 4c 65
+        E 2 e0 01 66
+        E 6 e0 5a 67
+        E 2 e0 25 68
+        E 2 e0 79 68
+        E 2 e0 2e 69
+        E 2 e0 6e 69
+        E 2 e0 23 6a
+        E 2 e0 58 6a
+        E 2 e0 17 6b
+        E 2 e0 4c 6b
+        E 2 e0 16 6c
+        E 2 e0 4b 6c
+        E 2 e0 0b 6d
+        E 2 e0 50 6d
+        E 2 e0 05 6e
+        E 2 e0 3a 6e
+        E 6 e0 58 6f
+        E 2 e0 03 70
+        E 2 e0 42 70
+        E 2 e0 77 70
+        E 2 e0 37 71
+        E 2 e0 6c 71
+        E 2 e0 36 72
+        E 2 e0 75 72
+        E 2 e0 2a 73
+        E 2 e0 5f 73
+        E 2 e0 04 74
+        E 2 e0 2f 74
+        E 2 e0 4e 74
+        E 2 e0 79 74
+        E 2 e0 23 75
+        E 6 e0 37 76
+        E 2 e0 62 76
+        E 2 e0 21 77
+        E 2 e0 4c 77
+        E 2 e0 01 78
+        E 2 e0 20 78
+        E 2 e0 4b 78
+        E 2 e0 6b 78
+        E 2 e0 2a 79
+        E 2 e0 5f 79
+        E 2 e0 1f 7a
+        E 2 e0 34 7a
+        E 2 e0 79 7a
+        E 2 e0 23 7b
+        E 2 e0 4d 7b
+        E 6 e0 22 7c
+        E 2 e0 37 7c
+        E 2 e0 4c 7c
+        E 2 e0 6c 7c
+        E 2 e0 01 7d
+        E 2 e0 2c 7d
+        E 2 e0 41 7d
+        E 2 e0 56 7d
+        E 2 e0 00 7e
+        E 2 e0 0b 7e
+        E 2 e0 2b 7e
+        E 2 e0 4a 7e
+        E 2 e0 6a 7e
+        E 2 e0 7f 7e
+        E 8 e0 3f 7f
+        E 3 e0 4a 7f
+        E 2 e0 5f 7f
+        E 2 e0 69 7f
+        E 2 e0 7f 7f
+        E 782 e0 74 7f
+        E 4 e0 30 7e
+        E 2 e0 66 7d
+        E 2 e0 16 7d
+        E 2 e0 4c 7c
+        E 2 e0 78 7b
+        E 2 e0 28 7b
+        E 2 e0 53 7a
+        E 2 e0 7f 79
+        E 2 e0 3a 79
+        E 2 e0 65 78
+        E 2 e0 76 77
+        E 2 e0 17 77
+        E 2 e0 42 76
+        E 2 e0 68 75
+        E 2 e0 1e 75
+        E 6 e0 25 73
+        E 2 e0 60 72
+        E 2 e0 01 72
+        E 2 e0 41 71
+        E 2 e0 72 70
+        E 2 e0 08 70
+        E 2 e0 29 6f
+        E 2 e0 59 6e
+        E 2 e0 05 6e
+        E 2 e0 20 6d
+        E 2 e0 4b 6c
+        E 2 e0 77 6b
+        E 2 e0 32 6b
+        E 2 e0 52 6a
+        E 2 e0 6e 69
+        E 6 e0 55 67
+        E 2 e0 76 66
+        E 2 e0 11 66
+        E 2 e0 1d 65
+        E 2 e0 53 64
+        E 2 e0 03 64
+        E 2 e0 39 63
+        E 2 e0 6f 62
+        E 2 e0 35 62
+        E 2 e0 55 61
+        E 2 e0 7b 60
+        E 2 e0 27 60
+        E 2 e0 3d 5f
+        E 2 e0 78 5e
+        E 2 e0 43 5e
+        E 6 e0 5f 5c
+        E 2 e0 20 5c
+        E 2 e0 6b 5b
+        E 2 e0 26 5b
+        E 2 e0 51 5a
+        E 2 e0 1c 5a
+        E 2 e0 62 59
+        E 2 e0 0d 59
+        E 2 e0 43 58
+        E 2 e0 19 58
+        E 2 e0 3f 57
+        E 2 e0 15 57
+        E 2 e0 6a 56
+        E 2 e0 4a 56
+        E 2 e0 25 56
+        E 6 e0 71 54
+        E 2 e0 2d 54
+        E 2 e0 62 53
+        E 2 e0 38 53
+        E 2 e0 79 52
+        E 2 e0 3e 52
+        E 2 e0 09 52
+        E 2 e0 54 51
+        E 2 e0 2a 51
+        E 3 e0 70 50
+        E 1 e0 45 50
+        E 2 e0 06 50
+        E 2 e0 51 4f
+        E 2 e0 31 4f
+        E 2 e0 0c 4f
+        E 6 e0 02 4e
+        E 2 e0 4d 4d
+        E 2 e0 1e 4d
+        E 2 e0 69 4c
+        E 2 e0 3f 4c
+        E 2 e0 14 4c
+        E 2 e0 6a 4b
+        E 2 e0 3a 4b
+        E 2 e0 10 4b
+        E 2 e0 70 4a
+        E 2 e0 50 4a
+        E 2 e0 26 4a
+        E 2 e0 11 4a
+        E 2 e0 71 49
+        E 2 e0 4c 49
+        E 6 e0 57 48
+        E 2 e0 2d 48
+        E 2 e0 08 48
+        E 2 e0 5e 47
+        E 2 e0 33 47
+        E 2 e0 7e 46
+        E 2 e0 69 46
+        E 2 e0 3f 46
+        E 2 e0 0f 46
+        E 2 e0 65 45
+        E 2 e0 30 45
+        E 2 e0 10 45
+        E 2 e0 5b 44
+        E 2 e0 41 44
+        E 2 e0 16 44
+        E 6 e0 17 43
+        E 2 e0 6d 42
+        E 2 e0 48 42
+        E 2 e0 1d 42
+        E 2 e0 7e 41
+        E 2 e0 3e 41
+        E 2 e0 14 41
+        E 2 e0 6f 40
+        E 2 e0 4f 40
+        E 2 e0 0f 40
+        E 2 e0 00 40
+        E 238 e0 70 3f
+        E 5 e0 16 3f
+        E 1 e0 73 3e
+        E 3 e0 56 3e
+        E 2 e0 24 3e
+        E 2 e0 06 3e
+        E 1 e0 68 3d
+        E 3 e0 36 3d
+        E 2 e0 1e 3d
+        E 2 e0 0a 3d
+        E 2 e0 58 3c
+        E 2 e0 3a 3c
+        E 2 e0 1c 3c
+        E 1 e0 75 3b
+        E 2 e0 48 3b
+        E 2 e0 20 3b
+        E 7 e0 29 3a
+        E 2 e0 01 3a
+        E 1 e0 54 39
+        E 2 e0 23 39
+        E 3 e0 67 38
+        E 1 e0 3f 38
+        E 2 e0 1c 38
+        E 2 e0 6b 37
+        E 2 e0 39 37
+        E 2 e0 07 37
+        E 2 e0 47 36
+        E 2 e0 0b 36
+        E 2 e0 45 35
+        E 2 e0 00 35
+        E 2 e0 49 34
+        E 6 e0 34 33
+        E 3 e0 7d 32
+        E 1 e0 56 32
+        E 3 e0 24 32
+        E 2 e0 72 31
+        E 1 e0 46 31
+        E 3 e0 0a 31
+        E 2 e0 58 30
+        E 2 e0 13 30
+        E 1 e0 52 2f
+        E 2 e0 79 2e
+        E 2 e0 3d 2e
+        E 2 e0 06 2e
+        E 2 e0 37 2d
+        E 2 e0 7b 2c
+        E 7 e0 11 2b
+        E 2 e0 47 2a
+        E 1 e0 15 2a
+        E 3 e0 5a 29
+        E 2 e0 19 29
+        E 1 e0 53 28
+        E 3 e0 0e 28
+        E 1 e0 52 27
+        E 2 e0 1b 27
+        E 2 e0 60 26
+        E 2 e0 2e 26
+        E 2 e0 64 25
+        E 2 e0 1e 25
+        E 2 e0 62 24
+        E 2 e0 3b 24
+        E 7 e0 21 23
+        E 2 e0 79 22
+        E 2 e0 4c 22
+        E 2 e0 1a 22
+        E 1 e0 69 21
+        E 2 e0 41 21
+        E 2 e0 05 21
+        E 2 e0 58 20
+        E 2 e0 27 20
+        E 2 e0 09 20
+        E 2 e0 6b 1f
+        E 2 e0 4d 1f
+        E 2 e0 39 1f
+        E 2 e0 0d 1f
+        E 2 e0 79 1e
+        E 7 e0 1f 1e
+        E 2 e0 0b 1e
+        E 1 e0 64 1d
+        E 3 e0 4b 1d
+        E 2 e0 2d 1d
+        E 1 e0 0f 1d
+        E 3 e0 71 1c
+        E 1 e0 54 1c
+        E 3 e0 36 1c
+        E 2 e0 18 1c
+        E 2 e0 7a 1b
+        E 2 e0 75 1b
+        E 1 e0 57 1b
+        E 3 e0 39 1b
+        E 1 e0 1c 1b
+        E 7 e0 4c 1a
+        E 2 e0 2e 1a
+        E 1 e0 15 1a
+        E 3 e0 78 19
+        E 2 e0 5a 19
+        E 1 e0 46 19
+        E 3 e0 1e 19
+        E 1 e0 0a 19
+        E 2 e0 00 19
+        E 3 e0 63 18
+        E 1 e0 45 18
+        E 2 e0 2c 18
+        E 2 e0 0e 18
+        E 2 e0 66 17
+        E 2 e0 52 17
+        E 7 e0 03 17
+        E 1 e0 6a 16
+        E 2 e0 42 16
+        E 3 e0 24 16
+        E 2 e0 73 15
+        E 1 e0 55 15
+        E 2 e0 2d 15
+        E 2 e0 00 15
+        E 2 e0 6d 14
+        E 2 e0 27 14
+        E 2 e0 09 14
+        E 2 e0 61 13
+        E 2 e0 44 13
+        E 2 e0 2b 13
+        E 2 e0 79 12
+        E 7 e0 16 12
+        E 2 e0 69 11
+        E 2 e0 41 11
+        E 2 e0 0f 11
+        E 1 e0 5e 10
+        E 2 e0 2c 10
+        E 3 e0 7f 0f
+        E 1 e0 4e 0f
+        E 3 e0 26 0f
+        E 1 e0 08 0f
+        E 2 e0 4c 0e
+        E 2 e0 33 0e
+        E 2 e0 6e 0d
+        E 2 e0 3c 0d
+        E 2 e0 0a 0d
+        E 7 e0 66 0b
+        E 2 e0 49 0b
+        E 1 e0 17 0b
+        E 2 e0 6a 0a
+        E 2 e0 4c 0a
+        E 2 e0 25 0a
+        E 2 e0 7d 09
+        E 2 e0 55 09
+        E 2 e0 1e 09
+        E 2 e0 6d 08
+        E 2 e0 45 08
+        E 2 e0 31 08
+        E 2 e0 13 08
+        E 2 e0 75 07
+        E 2 e0 5d 07
+        E 7 e0 6f 06
+        E 2 e0 51 06
+        E 1 e0 34 06
+        E 3 e0 11 06
+        E 1 e0 73 05
+        E 3 e0 55 05
+        E 1 e0 4b 05
+        E 2 e0 37 05
+        E 2 e0 23 05
+        E 2 e0 06 05
+        E 2 e0 68 04
+        E 2 e0 4a 04
+        E 2 e0 3b 04
+        E 2 e0 1d 04
+        E 2 e0 09 04
+        E 7 e0 44 03
+        E 2 e0 3a 03
+        E 1 e0 1c 03
+        E 3 e0 74 02
+        E 1 e0 65 02
+        E 2 e0 51 02
+        E 2 e0 48 02
+        E 2 e0 34 02
+        E 3 e0 2a 02
+        E 2 e0 20 02
+        E 2 e0 16 02
+        E 2 e0 0c 02
+        E 2 e0 78 01
+        E 2 e0 6e 01
+        E 2 e0 64 01
+        E 6 e0 46 01
+        E 1 e0 32 01
+        E 2 e0 28 01
+        E 2 e0 15 01
+        E 2 e0 10 01
+        E 2 e0 06 01
+        E 2 e0 7c 00
+        E 2 e0 68 00
+        E 2 e0 54 00
+        E 2 e0 4a 00
+        E 2 e0 40 00
+        E 2 e0 2c 00
+        E 2 e0 22 00
+        E 2 e0 0e 00
+        E 2 e0 00 00
+        E 759 e0 0e 00
+        E 4 e0 6d 00
+        E 2 e0 10 01
+        E 2 e0 28 01
+        E 2 e0 5a 01
+        E 2 e0 7d 01
+        E 2 e0 20 02
+        E 2 e0 3e 02
+        E 2 e0 51 02
+        E 2 e0 74 02
+        E 2 e0 12 03
+        E 2 e0 35 03
+        E 2 e0 3f 03
+        E 2 e0 58 03
+        E 2 e0 7f 03
+        E 2 e0 18 04
+        E 6 e0 77 04
+        E 2 e0 0b 05
+        E 2 e0 23 05
+        E 2 e0 41 05
+        E 2 e0 5a 05
+        E 2 e0 64 05
+        E 2 e0 6e 05
+        E 2 e0 02 06
+        E 2 e0 07 06
+        E 3 e0 11 06
+        E 2 e0 1b 06
+        E 2 e0 2f 06
+        E 3 e0 39 06
+        E 2 e0 43 06
+        E 6 e0 51 06
+        E 2 e0 5b 06
+        E 2 e0 65 06
+        E 2 e0 6f 06
+        E 4 e0 79 06
+        E 2 e0 03 07
+        E 52 80 39 00
+        E 0 80 3e 00
+        E 1 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {5B237F84-7073-F14E-B04B-D0F97BB56F1D}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 16
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+  >
+  <TRACK {3C928ABE-12CC-E443-A54C-32715814BB37}
+    NAME dragon-studio-car-crash-sound-effect-376874
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3C928ABE-12CC-E443-A54C-32715814BB37}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 8.01801480103987
+      SNAPOFFS 0
+      LENGTH 2.09086167800453
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6F67834A-8185-C64D-B29B-C776AB90D1B4}
+      IID 683
+      NAME dragon-studio-car-crash-sound-effect-376874.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {52ADC00E-574E-BF45-91B2-21203F422AE4}
+      <SOURCE MP3
+        FILE "Media/dragon-studio-car-crash-sound-effect-376874.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/dragon-studio-car-crash-sound-effect-376874.mp3
+      >
+    >
+  >
+  <TRACK {A4D2B2D6-ACB0-DA40-BF30-EB7A4A1635C1}
+    NAME 51481822-car-crash-382137
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.66233281984381 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A4D2B2D6-ACB0-DA40-BF30-EB7A4A1635C1}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 8.48868835403849
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A3F0C84A-3C15-0F43-A473-22270FD9C570}
+      IID 684
+      NAME 51481822-car-crash-382137.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {68BA313C-829A-C341-9F86-B7EDFFE83389}
+      <SOURCE MP3
+        FILE "Media/51481822-car-crash-382137.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/51481822-car-crash-382137.mp3
+      >
+    >
+  >
+  <TRACK {117D635A-4250-7644-8F00-1016C8C416CD}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.57403385915171 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {117D635A-4250-7644-8F00-1016C8C416CD}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 3.49218191780065
+      SNAPOFFS 0
+      LENGTH 6.39337920331741
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AA732ABC-63CF-4A41-8753-0A94CF540BE9}
+      IID 685
+      NAME freesound_community-car-crash_ext-6388.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C2A996BD-9367-FA4B-8E5C-4F9E07212691}
+      <SOURCE MP3
+        FILE "Media/freesound_community-car-crash_ext-6388.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-car-crash_ext-6388.mp3
+      >
+    >
+  >
+  <TRACK {49DAAD8A-787A-FA4B-BB39-7B7B08CE226C}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1.29676439815962 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {49DAAD8A-787A-FA4B-BB39-7B7B08CE226C}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 9.59285676293153
+      SNAPOFFS 0
+      LENGTH 7.68195833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.87502409661875 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {387968AF-BD2D-A54C-BF13-9FCE930AE381}
+      IID 687
+      NAME freesound_community-rewind-14629.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0881B42A-02DD-534C-92C9-13C8C4DC2598}
+      <SOURCE MP3
+        FILE "Media/freesound_community-rewind-14629.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-rewind-14629.mp3
+      >
+    >
+  >
+  <TRACK {6AB7A52E-90F2-024F-9D05-1751BBD374F8}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.86872391523433 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 1 5088 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {6AB7A52E-90F2-024F-9D05-1751BBD374F8}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 0 262 647 661
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3i: Studio Instrument Collection (Akai Professional)" "Studio Instrument Collection.vst3" 0 "" 1215015437{ABCDEF019182FAEB53564B5853564B58} ""
+        DaprSO5e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABTAwAAAQAAAP//AAA=
+        QwMAAAEAAAACAAAAjwIAAAAAAABKdXJhAC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvQWthaS9TdHVkaW8gSW5zdHJ1bWVudCBDb2xsZWN0aW9uL1ByZXNldHMv
+        QUlSIE11c2ljIFRlY2hub2xvZ3kgLSBNUEMgLSBKdXJhL1ByZXNldHMvMDAwNi1BcnAgUG9seS1Qcm9kaWdpb3VzLnhwbAAAAAEAAAAAAAAAAQAAAAEAAAAAAAAAU2Vx
+        AC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvQWthaS9NUEMvQ29udGVudC9jb20uYWthaXByby5tcGMuZXhwYW5zaW9uLm1wa2RydW1raXRzLzkwcy1LaXQtU0Eg
+        U3dhdCBFbSAxMDMueHBtAAAAAAAAAAAAAABWAAAAQ3V0b2ZmAFK4nj5SZXNvbmFuY2UAzcwMP0F0dGFjawAAAAAAUmVsZWFzZQAK1yM/U3ViIExldmVsAGZm5j5Ob2lz
+        ZQAAAIA+RGVsYXkA9SjcPlJldmVyYgCPwnU9AAAAAAAAAAAAAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8A
+        AAA/MzMzPwAAQD+PwjU/hesRPxSuBz+PwjU/j8I1P4/CNT+PwjU/j8I1P4/CNT9SuB4/KVwPP83MDD/NzAw/zMxMPwAAAD8AAAA/AAAAP1K4Hj8AAAA/hevRPvYoHD8A
+        AAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8A
+        AIA/AACAP3oFAAABAAAAFgMAAAEAAAACAAAAAAAAAGlzUGx1Z2luTWlzc2luZ05vdGlmaWNhdGlvblBvcHVwVmlzaWJsZQABAQNtaXNzaW5nUGx1Z2luTmFtZXNMaXN0
+        AAEEBVtdAAEAAAAAAAAAAAAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAQFCeXBhc3MAAQEDAB0AAAAAAAAASlVDRVByaXZhdGVEYXRhAAAAAAAAAAA=
+        AAAAAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {E407A452-6358-C346-AC17-3424A9951B5A}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 8.115625
+      SNAPOFFS 0
+      LENGTH 14.89956829384198
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C9E38B81-8BC3-334F-8F06-F64D95352F26}
+      IID 698
+      NAME 06-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E15A9ABB-1042-D045-8155-6223F8993184}
+      RECPASS 8
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {20CF9BAF-E735-1842-AECE-0185392F8ACD}
+        <X 6981 0
+          8EcAXTsAAQP3
+        >
+        <X 533 0
+          8EcAXTsAAQL3
+        >
+        E 1354 90 1b 08
+        E 0 90 1b 08
+        E 5477 90 1c 08
+        E 0 90 1c 08
+        E 9545 80 1b 00
+        E 0 80 1b 00
+        E 2004 80 1c 00
+        E 0 80 1c 00
+        E 3301 90 1b 08
+        E 0 90 1b 08
+        E 2738 80 1b 00
+        E 0 80 1b 00
+        E 3246 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {502DC7C3-BCA2-0E47-81D9-09D2B0A5D022}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 258
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+  >
+  <TRACK {1D7AAF46-9F21-334F-9284-810C0E08325A}
+    NAME black_kumizhi-industrial-glitch-texture-531629
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.12609984410629 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {1D7AAF46-9F21-334F-9284-810C0E08325A}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 58 558 709 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.vst.dylib 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAPyo5Nz8AAAA/AACAPwAAAAAAAIA/AAAAAA==
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {246AB327-0E19-D246-A3BF-64F93AEF85D9}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 10.60856565891299
+      SNAPOFFS 0
+      LENGTH 22.15290249433107
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A0E54EB8-5FE8-4649-91C6-1FEBBAF570A7}
+      IID 699
+      NAME black_kumizhi-industrial-glitch-texture-531629.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9E6710DE-0423-964D-9A52-35A12F681307}
+      <SOURCE MP3
+        FILE "Media/black_kumizhi-industrial-glitch-texture-531629.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/black_kumizhi-industrial-glitch-texture-531629.mp3
+      >
+    >
+  >
+  <TRACK {2ACD5D6D-DE56-EB4B-906E-443530D51A3B}
+    NAME soundreality-labyrinth-for-the-brain-190096
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.57403385915171 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2ACD5D6D-DE56-EB4B-906E-443530D51A3B}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 58 558 709 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.vst.dylib 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAP10aPz8AAAA/AACAPwAAAAAAAIA/AAAAAA==
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {06660B9E-6646-1D48-9A9A-10028D2FB1A7}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 10.93984489399008
+      SNAPOFFS 0
+      LENGTH 20.01697916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {713DE232-AD75-294C-9ED6-1CE72FABA45E}
+      IID 700
+      NAME soundreality-labyrinth-for-the-brain-190096.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {DC820B40-BC6F-D646-8FE4-615633B03699}
+      <SOURCE MP3
+        FILE "Media/soundreality-labyrinth-for-the-brain-190096.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/soundreality-labyrinth-for-the-brain-190096.mp3
+      >
+    >
+  >
+>

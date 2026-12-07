@@ -1,0 +1,616 @@
+<REAPER_PROJECT 0.1 "7.68/macOS-arm64" 1796648838 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3199 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 0
+  ZOOM 4.18049763795354 0 0
+  VZOOMEX 6 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 1
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE ""
+  RENDER_PATTERN ""
+  RENDER_FMT 0 2 0
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 56
+  SELECTION2 0 56
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERFXLIST
+    WNDRECT 58 558 709 324
+    SHOW 0
+    LASTSEL 0
+    DOCKED 0
+    BYPASS 0 0 0
+    <VST "VST: ReaVerbate (Cockos)" reaverbate.vst.dylib 0 "" 1920361016<56535472766238726561766572626174> ""
+      OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+      776t3g3wrd5DAgA/AACAP2MOgjsddJE+AACAPwAAAAAAAIA/AAAAAA==
+      AAAQAAAA
+    >
+    FLOATPOS 0 0 0 0
+    FXID {DD224B25-A93A-E546-B386-A1E89254B5AD}
+    WAK 0 0
+  >
+  <MASTERPLAYSPEEDENV
+    EGUID {51D4E5D5-8C22-4646-9F47-AAE954CE86C6}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {D40A3542-D5A7-7243-AE26-9A6272F9D6E1}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1
+  RULERLANE 2 8 "" 0 -1
+  <PROJBAY
+  >
+  <TRACK {5341D2E2-8C36-0F4D-905C-95FA6A3E6D53}
+    NAME Unintelligible-2
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {5341D2E2-8C36-0F4D-905C-95FA6A3E6D53}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 38.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 8.01868045247622 0 1 0 0 0
+      FADEOUT 1.1 0.01 2.5 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {8BC13492-5FD8-C743-AA3B-28109F577976}
+      IID 900
+      NAME Unintelligible-2.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D72AA75A-667F-F94F-BA6A-29C106F4036B}
+      <SOURCE MP3
+        FILE "Media/Unintelligible-2.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/Unintelligible-2.mp3
+      >
+    >
+    <ITEM
+      POSITION 36
+      SNAPOFFS 0
+      LENGTH 17.59977006990115
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 2.5 1 1 0 0
+      FADEOUT 1.1 0.01 0.59977006990115 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B4BBFA77-45A8-4946-99AC-F8AA8028DDDB}
+      IID 900
+      NAME Unintelligible-2.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 50.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2A95CF1E-D006-A341-92E3-7C5BAD08CBE6}
+      <SOURCE MP3
+        FILE "Media/Unintelligible-2.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/Unintelligible-2.mp3
+      >
+    >
+    <ITEM
+      POSITION 53
+      SNAPOFFS 0
+      LENGTH 3
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 0.59977006990115 1 1 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AA06DC6A-461B-B243-97AE-8552E47B3323}
+      IID 900
+      NAME Unintelligible-2.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 72.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D8E63658-B0DC-A64C-B703-21756E1AF9C6}
+      <SOURCE MP3
+        FILE "Media/Unintelligible-2.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/Unintelligible-2.mp3
+      >
+    >
+  >
+  <TRACK {C3E0D2CC-15DD-8F47-A959-97E16F9AF14C}
+    NAME Unintelligible
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.06479230471867 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C3E0D2CC-15DD-8F47-A959-97E16F9AF14C}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 58 558 709 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.vst.dylib 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAP+4jvz4Gg4s9AACAPzUoGjwAAIA/AAAAAA==
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {8F136D11-2AE9-B04D-9567-9AE865BEB00E}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 9
+      SNAPOFFS 0
+      LENGTH 38.70718820861678
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.24357660485617 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C57068B0-8EAB-C344-977E-BCD9DCC71CEE}
+      IID 901
+      NAME Unintelligible.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 1
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F846F446-B7F4-9045-8B33-DD1605D3A491}
+      <SOURCE MP3
+        FILE "Media/Unintelligible.mp3" 1
+      >
+      <TAKEFX
+        WNDRECT 61 252 475 278
+        SHOW 0
+        LASTSEL 0
+        DOCKED 0
+        BYPASS 0 0 0
+        <VST "VST3: kHs Stereo (Kilohearts)" "kHs Stereo.vst3" 0 "" 1797913142{2A9E7892001C49C6003552A000F21CE9} ""
+          Nvopa+5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAATAIAAAEAAAD//wAA
+          PAIAAAEAAAABAAAANAIAAFBLAwQUAAgICADpcIddAAAAAAAAAAAAAAAACgAAAHN0YXRlLmpzb27t28lOwzAUBdB18hXIYklRW6gYtqhLNgwLhFBlktfUqofIsVtB1X/H
+          dpIOtJ9wN5Fy35Dj7L3JM6ZMSZI9XmzyLGNrUbpFeGHD65uHyfh+PJqwq1goac69dE3XmLFL91NT7NxVrlJec0vazSprfJ0WdTlp/i2pjJGznrpUCS2U+G3zOZdNX/AN
+          zaRZz2pLhWiE0eGtEsVsbeySh936ZEKKgnSaKpb7Wiht0wF23saRJdOeqpLmO7SdHqovdEpTesldUMTWz5hlaeBwZN/UToWa47YiF7dv++jsbwh54e2KDv5XiLgKx3TH
+          WWO8LShtTEm3FxhggAEGGGCAAQYYYIABBhhggAEGGGCAAQYYYIABBhhggAEGGGCAAQYYYIABBhhggAEGGGCAAQYYYIABBhhggAEGGGDOYuLzK1WZ9ur56L5cmMv7W3g1
+          1zEZDK/Hd5PR7fA2rWRKJMooNMY+VltqWnGsUincP2tY1N5TbN80V0ndz6/IxjuD/YKmTDcCx93X5sYq7toPtsukr0SCjYaTHUKR4/0G7t3C2Njx9DJ9f52+DQbT5+nL
+          R+zNt/kfUEsHCJ3yFwquAQAASDkAAFBLAQIAABQACAgIAOlwh12d8hcKrgEAAEg5AAAKAAAAAAAAAAAAAAAAAAAAAABzdGF0ZS5qc29uUEsFBgAAAAABAAEAOAAAAOYB
+          AAAAAAAAAAAAAAAA
+          AAAAAAAA
+        >
+        FLOATPOS 0 0 0 0
+        FXID {010BA805-EB1F-0648-9988-A9F5D39F55F6}
+        WAK 0 0
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/Unintelligible.mp3
+      >
+    >
+  >
+  <TRACK {154F668A-EBD5-2B45-B6AF-15F9C826A8A2}
+    NAME freesound_community-male-croud-talking-22444
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.15361769889688 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {154F668A-EBD5-2B45-B6AF-15F9C826A8A2}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 22
+      SNAPOFFS 0
+      LENGTH 34
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.78048876656334 0 1 0 0 0
+      FADEOUT 1 5.90390527814725 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7CC433C7-D1C0-E74B-BDD4-D36678E86FAC}
+      IID 912
+      NAME freesound_community-male-croud-talking-22444.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 22
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {5313E004-6E79-4D4B-A2BA-41246D63255F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-male-croud-talking-22444.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-male-croud-talking-22444.mp3
+      >
+    >
+  >
+  <TRACK {993C2836-D1C4-1A4B-951E-EC6BB5CFCFC6}
+    NAME sdking79-man-talking-unintelligibly-1-546038
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.08205802497974 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {993C2836-D1C4-1A4B-951E-EC6BB5CFCFC6}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 30
+      SNAPOFFS 0
+      LENGTH 11.73697916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.98100012946949 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F00DE182-3B69-834E-8905-E4C3791A4327}
+      IID 911
+      NAME sdking79-man-talking-unintelligibly-1-546038.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {344C42E7-6488-044F-A061-06F9E1EC10C9}
+      <SOURCE MP3
+        FILE "Media/sdking79-man-talking-unintelligibly-1-546038.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/sdking79-man-talking-unintelligibly-1-546038.mp3
+      >
+    >
+  >
+  <TRACK {92F87246-8A05-D84A-910E-A4846B81FB40}
+    NAME soundhunterin-female-voices-crowds-chatting-talking-women-on-fair-frauenstimmen-140260
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.66233281984381 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {92F87246-8A05-D84A-910E-A4846B81FB40}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 40
+      SNAPOFFS 0
+      LENGTH 6.26595833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 1.83563263750145 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {49C26A05-A5A0-C54F-BB2D-677CE5224CC7}
+      IID 914
+      NAME freesound_community-female-babble-45052.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0B14289D-3639-B949-9189-363E2FA9768F}
+      <SOURCE MP3
+        FILE "Media/freesound_community-female-babble-45052.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-female-babble-45052.mp3
+      >
+    >
+  >
+  <TRACK {1F58D770-F65E-244F-9B5B-008EE9ECBB7D}
+    NAME freesound_community-female-babble-45052
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {1F58D770-F65E-244F-9B5B-008EE9ECBB7D}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 33
+      SNAPOFFS 0
+      LENGTH 6.26595833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.9192069075815 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A0C7BC7A-86B3-2845-9512-B3D814B37607}
+      IID 915
+      NAME freesound_community-female-babble-45052.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {921CC392-0646-A04F-97D3-3942B0433C2B}
+      <SOURCE MP3
+        FILE "Media/freesound_community-female-babble-45052.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-female-babble-45052.mp3
+      >
+    >
+  >
+  <TRACK {E0C9D0C1-A219-3744-A8A0-5B1B5C53F810}
+    NAME freesound_community-woman-whispering-asmr-02-27801
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.60461584959645 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {E0C9D0C1-A219-3744-A8A0-5B1B5C53F810}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 34
+      SNAPOFFS 0
+      LENGTH 19.89795833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 5.09092496096866 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F0133245-7532-614B-8B36-B27BE09E83F7}
+      IID 916
+      NAME freesound_community-woman-whispering-asmr-02-27801.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9933C768-5438-B044-A3E2-32B8C5A9B0A7}
+      <SOURCE MP3
+        FILE "Media/freesound_community-woman-whispering-asmr-02-27801.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-woman-whispering-asmr-02-27801.mp3
+      >
+    >
+  >
+  <TRACK {D47CAEC3-74C6-7243-93D0-A59C82A310CE}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1.13940545653072 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {D47CAEC3-74C6-7243-93D0-A59C82A310CE}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 14
+      SNAPOFFS 0
+      LENGTH 42
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 5.54546248048433 0 1 0 0 0
+      FADEOUT 1 8.15880564451052 0 1 0 0 0
+      MUTE 0 0
+      SEL 1
+      IGUID {D5212F61-4E25-6249-AFB4-2CEB78AD27D2}
+      IID 917
+      NAME freesound_community-people-talking-20327.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {609F5750-F253-8D4B-A8BC-80CCEC1F6BE8}
+      <SOURCE MP3
+        FILE "Media/freesound_community-people-talking-20327.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME /Users/creusetemery/Downloads/freesound_community-people-talking-20327.mp3
+      >
+    >
+  >
+>
