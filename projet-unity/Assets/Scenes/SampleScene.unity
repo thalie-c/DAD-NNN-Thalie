@@ -1390,6 +1390,7 @@ GameObject:
   m_Component:
   - component: {fileID: 975419732}
   - component: {fileID: 975419731}
+  - component: {fileID: 975419733}
   m_Layer: 0
   m_Name: Scheduler
   m_TagString: Untagged
@@ -1468,6 +1469,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &975419733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975419730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56848eb2c665d724cbdcefe31669a5fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DemoControls
+  scheduler: {fileID: 975419731}
+  leadSeconds: 3
 --- !u!1 &982109382
 GameObject:
   m_ObjectHideFlags: 0
@@ -1478,6 +1493,7 @@ GameObject:
   m_Component:
   - component: {fileID: 982109384}
   - component: {fileID: 982109383}
+  - component: {fileID: 982109385}
   m_Layer: 0
   m_Name: Clock
   m_TagString: Untagged
@@ -1516,6 +1532,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &982109385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 982109382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04ce61d2932566248bb52bc0b6d2b61f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuadController
 --- !u!1 &1067547371
 GameObject:
   m_ObjectHideFlags: 0
@@ -2160,7 +2188,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1674675992}
   - component: {fileID: 1674675991}
-  - component: {fileID: 1674675993}
   m_Layer: 0
   m_Name: test quadri
   m_TagString: Untagged
@@ -2280,18 +2307,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1674675993
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1674675990}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 04ce61d2932566248bb52bc0b6d2b61f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::QuadController
 --- !u!1 &1754869082
 GameObject:
   m_ObjectHideFlags: 0
