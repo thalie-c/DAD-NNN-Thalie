@@ -47,7 +47,7 @@ Présentation et argumentation : parti pris argumenté (Schaeffer, Chion, Schafe
 - **Nom de projet** Rainy Car Ride
 - **Description du projet (environ 150 mots) :**
 Rainy Car Ride est un jeu vidéo contemplatif et narratif, presque entièrement sonore, qui se déroule en temps réel. Le joueur incarne un enfant assis à l'arrière d'une voiture conduite par ses parents, prisonnier d'un voyage sans fin : une boucle temporelle se réinitialise chaque jour à minuit. Tout passe par l'écoute : la pluie sur la carrosserie, le moteur, la radio, les bruits de la route et de l'habitacle. </br>
-Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : une voiture qui les double à toute vitesse, une radio qui capte autre chose que des stations, un papillon géant qui passe devant la vitre.. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
+Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : une voiture qui les double à toute vitesse, une radio qui capte autre chose que des stations, un papillon géant qui passe devant la vitre. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
 Le projet prend la forme d'une installation sans écran : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle.
 
 
@@ -89,7 +89,7 @@ Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se
 Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles. </br>
 Irv Teibel, Environments (1969-1979) : onze disques d'enregistrements de sons naturels vendus pour leurs effets psychologiques, précurseurs de la capsule sonore apaisante.</br>
 Phaune Radio et Floriane Pochon (Earigami, créations avec Alain Damasio) : formes sonores courtes et fiction radiophonique, références pour mes événements-capsules.</br>
-Valentina Tanni, Vibes lore core : esthétique de l'évasion numérique (Audimat) : les esthétiques d'internet et l'idée du cocon numérique.
+Valentina Tanni, Vibes lore core : esthétique de l'évasion numérique (Audimat) : les esthétiques d'internet et l'idée du cocon numérique.</br>
 Design Museum, Weird Sensation Feels Good : The World of ASMR (Londres, 2022) : première exposition internationale consacrée à l'ASMR.</br>
 Paris ASMR et le Louvre, Alone in the Louvre (2019) : une visite nocturne presque sans parole, portée par les sons ambiants et les pas.</br>
   - Jeux et fiction interactive </br>
@@ -110,7 +110,7 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Eventuellement je pourrais apporter un énorme ours en peluche pour rendre explicite le fait que l'on soit un enfant.
 ### Processus de création sonore
 
-Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effet sonore sur pixabay, la sonotheque, youtube etc... pour ensuite les retravaillé systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai au préalablement installer sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
+Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effets sonores libre de droits sur pixabay, la sonotheque, youtube etc... pour ensuite les retravailler systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai installer au préalable sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
 Pour composer le tout j'utilise Reaper afin de superposer mes différentes sources audios, les retravailler, retravailler les volumes, ajouter des effets etc...
 ![screenshots-1(debutdetravail)](image/1.png)
 
@@ -174,7 +174,7 @@ RAS
 ### 27/11/2026
 
 - **Ce que j'ai fais :**
-  J'ai mis au point la correspondance temps/annimation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discuteé de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
+  J'ai mis au point la correspondance temps/animation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discuteé de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
 - **Problèmes rencontrés :**
   Je n'aurais peut-être pas de carte son à moi, sauf si je l'achète à temps, il va falloir que je l'emprunte au PAD ou à Elise Voet. 
 - **Prochaine étape :**
@@ -189,7 +189,7 @@ RAS
 - **Problèmes rencontrés :**
   A part trouver des idées créatives, RAS.
 - **Prochaine étape :**
-   Modifier mon script afin que l'animation soit coordonné avec le son et le temps réel. 
+   Modifier mon script afin que l'animation soit coordonnée avec le son et le temps réel. 
 ![tableau-d'événements](image/tableau.jpeg)
 
 ### 25/11/2026
