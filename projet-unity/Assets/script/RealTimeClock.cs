@@ -3,7 +3,7 @@ using UnityEngine;
 
 // Fournit l'heure de la journée, en secondes depuis minuit.
 // Mode normal : lit l'horloge de l'ordinateur.
-// Mode test : part d'une heure de ton choix et avance à vitesse normale.
+// Mode test / démonstration : part d'une heure choisie (ou saute à une heure) et avance à vitesse normale.
 public class RealTimeClock : MonoBehaviour
 {
     [Header("Mode test")]
@@ -38,6 +38,21 @@ public class RealTimeClock : MonoBehaviour
         float now = ReadSeconds();
         if (now < SecondsOfDay) OnMidnight?.Invoke();
         SecondsOfDay = now;
+    }
+
+    // Saute à une heure donnée (en secondes depuis minuit) et continue de là
+    public void JumpToTime(float seconds)
+    {
+        useSimulatedTime = true;
+        simulatedSeconds = Mathf.Repeat(seconds, 86400f);
+        SecondsOfDay = simulatedSeconds;   // évite un faux "minuit" au prochain Update
+    }
+
+    // Revient à l'horloge de l'ordinateur
+    public void ReturnToRealTime()
+    {
+        useSimulatedTime = false;
+        SecondsOfDay = ReadSeconds();
     }
 
     float ReadSeconds()
