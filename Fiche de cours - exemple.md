@@ -142,6 +142,13 @@ Le niveau d'abstraction de mes sons vous semble-t-il juste ? Certains ne sont pl
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
+### 07/12/2026
+- **Ce que j'ai fait :**
+J'ai créer et modifier certains effets sonores, j'ai avancé dans ma recherche de références et j'ai améliorer mon repos github.
+- **Problèmes rencontrés :**
+Il était compliqué de se projeté dans un espace 3D quand je n'ai pas accès à un dispositif sonore immersif.
+- **Prochaine étape :**
+ Ajouter mes nouveaux effets sonores dans unity, ajouter un code permettant de passer directement d'événement en événement sonore. 
 
 ### 04/12/2026
 - **Ce que j'ai fait :**
