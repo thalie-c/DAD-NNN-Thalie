@@ -98,7 +98,15 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 
 
 
-## Actions
+#### Besoins techniques : 
+- 2 multiprises
+- 2 rallonges
+- 4 enceintes
+- 4 cables d'enceintes et leurs rallonges
+- carte son
+- ?
+![installation croquis](image/testinstall.jpeg)
+
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
@@ -108,6 +116,8 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
 Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Eventuellement je pourrais apporter un énorme ours en peluche pour rendre explicite le fait que l'on soit un enfant.
+
+## Besoin 
 ### Processus de création sonore
 
 Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effets sonores libre de droits sur pixabay, la sonotheque, youtube etc... pour ensuite les retravailler systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai installer au préalable sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
