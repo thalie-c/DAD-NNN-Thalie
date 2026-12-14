@@ -13,7 +13,7 @@
 ### Présentation personnelle
 
 - Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :
-- J'aimerais créer un jeu vidéo contemplatif/narratif en temps réel et majoritairement sonore. Pour cela j'aimerais d'abord faire des recherches sur le sujet du temps réel dans le jeu vidéo, sur différents artistes novateurs et leurs médiums utilisé. Ensuite j'aimerais trouver le meilleur outil afin que je puisse commencer a coder. Ensuite j'aimerais écrire les différents événements du jeu et enfin faire la bande sonore. 
+- J'aimerais créer un jeu vidéo contemplatif/narratif en temps réel et majoritairement sonore. Pour cela j'aimerais d'abord faire des recherches sur le sujet du temps réel dans le jeu vidéo, sur différents artistes novateurs et leurs médiums utilisés. Ensuite j'aimerais trouver le meilleur outil afin que je puisse commencer à coder. Ensuite j'aimerais écrire les différents événements du jeu et enfin faire la bande sonore. 
 
 ### Compétences
 
@@ -47,7 +47,7 @@ Présentation et argumentation : parti pris argumenté (Schaeffer, Chion, Schafe
 - **Nom de projet** Rainy Car Ride
 - **Description du projet (environ 150 mots) :**
 Rainy Car Ride est un jeu vidéo contemplatif et narratif, presque entièrement sonore, qui se déroule en temps réel. Le joueur incarne un enfant assis à l'arrière d'une voiture conduite par ses parents, prisonnier d'un voyage sans fin : une boucle temporelle se réinitialise chaque jour à minuit. Tout passe par l'écoute : la pluie sur la carrosserie, le moteur, la radio, les bruits de la route et de l'habitacle. </br>
-Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : une voiture qui les double à toute vitesse, une radio qui capte autre chose que des stations, un papillon géant qui passe devant la vitre. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
+Le jeu suit l'horloge réelle. Des événements plus ou moins réalistes surviennent à heures fixes : une voiture qui les double à toute vitesse, une radio interrompue par des extraterrestres, des voix d'adultes qui se confondent. À minuit, la journée se termine par un accident de voiture, suivi d'un son qui évoque un voyage dans le temps : la boucle recommence. Les événements absurdes s'expliquent par le fait que le joueur incarne un enfant qui s'ennuie et laisse son imagination vagabonder. Il doit revenir à différents moments de la journée pour tous les découvrir. La narration reste abstraite et se passe de voix enregistrées : le son seul raconte.</br>
 Le projet prend la forme d'une installation sans écran : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle.
 
 
@@ -104,24 +104,26 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 - 4 enceintes
 - 4 cables d'enceintes et leurs rallonges
 - carte son
-- ?
+- un fauteuil
+- un clavier d'ordinateur pour le mode de démonstration
 ![installation croquis](image/testinstall.jpeg)
 
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
-// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
+![lien de la présentation oral](presentation-oral.md)
 
 ### Accrochage de rendu
 
-// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
-Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Eventuellement je pourrais apporter un énorme ours en peluche pour rendre explicite le fait que l'on soit un enfant.
 
-## Besoin 
+Je présente Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. J'apporte aussi un ours en peluche pour rendre explicite le fait que l'on soit un enfant.
+
+
 ### Processus de création sonore
 
-Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effets sonores libre de droits sur pixabay, la sonotheque, youtube etc... pour ensuite les retravailler systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai installer au préalable sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
+Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effets sonores libre de droits sur pixabay, la sonotheque pour ensuite les retravailler systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai installer au préalable sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
 Pour composer le tout j'utilise Reaper afin de superposer mes différentes sources audios, les retravailler, retravailler les volumes, ajouter des effets etc...
+L'installation compte dix sources sonores, combinées en treize événements répartis sur la journée, dont certains se répètent deux fois.
 ![screenshots-1(debutdetravail)](image/1.png)
 
 Intégration de différentes sources audio.
@@ -136,10 +138,9 @@ Intégration de différentes sources audio.
 ## Planification
 
 ### Planning de travail
-
 - Étape 1, semaine du 23 novembre : recherche de références et de techniques. Réalisée.
-- Étape 2, semaine du 30 novembre : écriture des événements, programmation de l'horloge réelle, synchronisation du son, de l'animation et de l'espace, audio mixer, début de la composition sonore. Réalisée en grande partie.
-- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit (lundi 7) ; calibration de la quadriphonie, mixage et tests avec des spectateurs (mardi 8 et mercredi 9) ; finalisation de la fiche et sauvegarde (jeudi 10) ; installation et rendu (vendredi 11).
+- Étape 2, semaine du 30 novembre : écriture des événements, programmation de l'horloge réelle, synchronisation du son et de l'animation, audio mixer, composition sonore. Réalisée.
+- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit, calibration de la quadriphonie à l'école (8 et 9 décembre), mixage, tests, installation et rendu (11 décembre). Réalisée.
 
 
 
@@ -152,9 +153,26 @@ Le niveau d'abstraction de mes sons vous semble-t-il juste ? Certains ne sont pl
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
+
+### 11/12/2026
+- **Ce que j'ai fait :** Présentation orale de cinq minutes, bien passée. [Installation et présentation de l'installation à [qui].]
+- **Problèmes rencontrés :** [à compléter]
+- **Prochaine étape :** Finaliser le dépôt GitHub.
+
+### 08/12/2026
+- **Ce que j'ai fait :** [à completer]
+- **Problèmes rencontrés :** [à compléter]
+- **Prochaine étape :** [à compléter]
+
+### 08/12/2026
+- **Ce que j'ai fait :** [Séances de calibration à l'école : ordre des canaux, trajectoires, volumes, tests avec des spectateurs.]
+- **Problèmes rencontrés :** [à compléter]
+- **Prochaine étape :** [à compléter]
+
+
 ### 07/12/2026
 - **Ce que j'ai fait :**
-J'ai créer et modifier certains effets sonores, j'ai avancé dans ma recherche de références et j'ai améliorer mon repos github.
+J'ai créé et modifié certains effets sonores, j'ai avancé dans ma recherche de références et j'ai amélioré mon repos github.
 - **Problèmes rencontrés :**
 Il était compliqué de se projeté dans un espace 3D quand je n'ai pas accès à un dispositif sonore immersif.
 - **Prochaine étape :**
@@ -216,7 +234,7 @@ RAS
 - **Problèmes rencontrés :**
   Après disscussion avec Robin, j'ai réalisé qu'une installation spatiale avec 4 haut parleur disposé autour d'un siege pourrait aussi bien fonctionner, et on se détacherait totalement d'un écran. Robin m'a assuré que la spatialisation peut toujours se faire par unity et sortir en quadriphonie. J'ai eu du mal a coordonner les événements sonores dans le temps avec l'espace, mes événements sortait de l'espace entendable par le joueur avant que l'heure correcte arrive. Surtout que je ne comprennait pas l'unité de mesure des animations, je l'ai donc changée pour des secondes. 
 - **Prochaine étape :**
-  Je vais devoir modifier mon script afin que l'annimation soit coordonner avec le son et le temps réel. Et commencer à établir une liste d'événements sonores qui pourrait intervenir dans la scène.
+  Je vais devoir modifier mon script afin que l'animation soit coordonner avec le son et le temps réel. Et commencer à établir une liste d'événements sonores qui pourrait intervenir dans la scène.
 
 ### 24/11/2026
 
