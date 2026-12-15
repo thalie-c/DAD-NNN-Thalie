@@ -30,13 +30,13 @@
 
 Code créatif : programmation en C# sous Unity d'un système qui lit l'horloge de l'ordinateur et déclenche, à heures précises, des sons spatialisés et animés, avec un mode de démonstration au clavier prévu pour le rendu. </br>
 
-Git et versioning : projet Unity, bandes sonores et fiche versionnés sur GitHub (plus de quarante commits), avec un suivi quotidien dans le journal de bord.</br>
+Projet Unity, bandes sonores et fiche versionnés sur GitHub (plus de quarante commits), avec un suivi quotidien dans le journal de bord. [Dépôt complété d'un README et d'un .gitignore pour Unity.]</br>
 
-Interactivité et rendu temps réel : synchronisation de l'horloge réelle, du son et de l'animation des sources sonores. Un événement rejoint en cours de route démarre au bon endroit du son et de la trajectoire.</br>
+Interactivité et rendu temps réel : Synchronisation de l'horloge réelle, du son et de l'animation des sources sonores : chaque événement démarre à l'heure programmée. Un mode de démonstration au clavier (N, B, R) permet de passer d'un événement à l'autre ou de revenir à l'heure réelle.</br>
 
-Installation et mise en espace : quatre haut-parleurs disposés autour d'un siège, sortie quadriphonique depuis Unity, réglage des volumes par un audio mixer.</br>
+Installation et mise en espace : quatre haut-parleurs disposés autour de fauteuils, sortie quadriphonique depuis Unity, réglage des volumes par un audio mixer.</br>
 
-Présentation et argumentation : parti pris argumenté (Schaeffer, Chion, Schafer, ASMR), glossaire ASMR publié en ligne, documentation du processus dans la fiche et le journal.
+Présentation et argumentation : parti pris argumenté (Schaeffer, Chion, Schafer, ASMR), glossaire ASMR publié en ligne, fiche de présentation à l'oral, documentation du processus dans la fiche et le journal.
 
 ## Projets
 
@@ -61,7 +61,7 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 
 ## Parti pris
 - L'écoute réduite, théorisée par Pierre Schaeffer dans son "Traité des objets musicaux" de 1966, consiste à écouter un son pour lui-même, en mettant de côté sa cause (sa source) et son sens (ce qu'il signifie). Cette démarche permet d'isoler ce que Schaeffer appelle l'objet sonore.
-- Le choix de renoncer à la voix enregistrée est un parti pris artistique avant d'être une contrainte de production. Dans l'audiovisuel, la voix occupe presque toujours le centre : Michel Chion parle de "vococentrisme" pour décrire cette hiérarchie qui relègue le reste du son au rang de décor. En laissant le récit passer par les bruits, les textures et la musique, Rainy Car Ride renverse cette hiérarchie et demande au joueur une écoute proche de ce que Pierre Schaeffer appelait l'"écoute réduite", attentive au son lui-même plutôt qu'à son sens. Ce choix s'accorde aussi au point de vue du projet :  un enfant à l'arrière d'une voiture ne comprend pas tout ce que disent les adultes, il en perçoit surtout le ton, le rythme, l'inquiétude. Les voix peuvent exister comme matière sonore, sans mots intelligibles, et le récit se construit alors dans l'espace laissé à l'imagination du joueur.
+- Le choix de renoncer à la voix enregistrée est un parti pris artistique avant d'être une contrainte de production. Dans l'audiovisuel, la voix occupe presque toujours le centre : Michel Chion parle de « vococentrisme » pour décrire cette hiérarchie qui relègue le reste du son au rang de décor. En laissant le récit passer par les bruits, les textures et la musique, Rainy Car Ride renverse cette hiérarchie et demande au joueur une écoute attentive au son lui-même plutôt qu'à son sens. Ce choix s'accorde aussi au point de vue du projet : un enfant à l'arrière d'une voiture ne comprend pas tout ce que disent les adultes, il en perçoit surtout le ton, le rythme, l'inquiétude. Les voix peuvent exister comme matière sonore, sans mots intelligibles, et le récit se construit alors dans l'espace laissé à l'imagination du joueur.
 - L'ASMR, que je pratique et que j'ai étudiée, irrigue Rainy Car Ride par ses matériaux (sons doux, répétitifs, rapprochés) et par sa fonction : la voiture devient une capsule où le son enveloppe l'enfant comme un cocon, entre peur et protection. Le jeu suit un glissement du réalisme vers l'onirisme à mesure que la nuit approche, et la boucle de minuit rejoue celle du sommeil. À rebours de l'économie de l'attention, le projet demande une écoute lente et sans informations à retenir.
 - Pour que la parole reste présente sans être intelligible, je m'appuie sur le masquage : un bruit large bande recouvre les fréquences de la voix, et il ne reste de la conversation des parents que son rythme et son ton. Cette idée prolonge les Environments d'Irv Teibel, où le bruit blanc naturel était proposé pour apaiser.
  
@@ -69,10 +69,9 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 #### Outils et techniques
 
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
-  unity, c#, Reaper, quadriphonie
-
+  Unity, C#, Reaper, clavier MIDI, banques de sons en ligne, GitHub, quadriphonie (quatre enceintes et une carte son à quatre sorties).
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
-  horloge réelle (System.DateTime), synchronisation animation/son/heure, spatialisation quadriphonique, conception sonore.
+  Horloge réelle (System.DateTime), synchronisation du son, de l'animation et de l'heure, spatialisation quadriphonique, audio mixer, conception sonore en trois couches (fond permanent, fonds temporaires superposés, signaux ponctuels).
 
 #### Références artistiques
 
@@ -98,16 +97,6 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 
 
 
-#### Besoins techniques : 
-- 2 multiprises
-- 2 rallonges
-- 4 enceintes
-- 4 cables d'enceintes et leurs rallonges
-- carte son
-- un fauteuil
-- un clavier d'ordinateur pour le mode de démonstration
-![installation croquis](image/testinstall.jpeg)
-
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
@@ -115,22 +104,32 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 
 ### Accrochage de rendu
 
+Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration au clavier permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Je n'ai pas pu tester l'installation complète dans l'espace d'accrochage, occupé par d'autres classes ; j'ai travaillé à partir de croquis et d'un calibrage sur les enceintes.
 
-Je présente Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. J'apporte aussi un ours en peluche pour rendre explicite le fait que l'on soit un enfant.
 
+J'ai choisi de faire mon installation sur la mezzanine afin que le spectateur soit à coté d'une grande baie vitré, rappelant la fenètre d'une voiture sur laquelle il pourrait laisser son regard divaguer. Ainsi j'ai décidé de placé les fauteuils en parallèle de la fenètre et face à un mur majoritairement vide, avec peu de pollution visuelle.
 
+#### Besoins techniques : 
+- 2 multiprises
+- 2 rallonges
+- 4 enceintes
+- 4 cables d'enceintes
+- carte son
+- un fauteuil
+- un clavier d'ordinateur pour le mode de démonstration
+![installation croquis](image/testinstall.jpeg)
 ### Processus de création sonore
 
-Pour créer mes événements sonores j'utilise deux techniques différentes. La première consiste à faire un travail de recherche d'effets sonores libre de droits sur pixabay, la sonotheque pour ensuite les retravailler systématiquement dans Reaper en jouant avec les effets disponibles ou avec des effets que j'ai installer au préalable sur le logiciel. La deuxième technique est d'utiliser mon clavier midi pour créer des sons à partir d'un sample, un effet sonore ou d'un instrument disponible depuis ma collection. Je me reserve aussi la possibilité d'enregistrer moi-même afin d'avoir un effet sonore plus naturel que je puisse retravailler sur Reaper. </br>
-Pour composer le tout j'utilise Reaper afin de superposer mes différentes sources audios, les retravailler, retravailler les volumes, ajouter des effets etc...
-L'installation compte dix sources sonores, combinées en treize événements répartis sur la journée, dont certains se répètent deux fois.
+Pour créer mes événements sonores, j'utilise deux techniques. La première consiste à chercher des effets sonores dans des banques en ligne (Pixabay, La Sonothèque, etc.) dont la licence permet la réutilisation, puis à les retravailler systématiquement dans Reaper, avec les effets disponibles ou des effets que j'ai installés au préalable. La deuxième consiste à utiliser mon clavier MIDI pour créer des sons à partir d'un sample, d'un effet sonore ou d'un instrument de ma collection. Je me réserve aussi la possibilité d'enregistrer moi-même des sons plus naturels, que je retravaille ensuite dans Reaper.
+
+Pour composer le tout, j'utilise Reaper afin de superposer mes sources audio, de retravailler les volumes et d'ajouter des effets. L'installation compte dix sources sonores, combinées en treize événements répartis sur la journée, dont certains se répètent deux fois.
 ![screenshots-1(debutdetravail)](image/1.png)
 
 Intégration de différentes sources audio.
 
 ![tableau-d'événements](image/2.png)
 
-évenement sonore de base destiné à être jouer en boucle.
+Évenement sonore de base destiné à être jouer en boucle.
 
 
 
@@ -140,7 +139,7 @@ Intégration de différentes sources audio.
 ### Planning de travail
 - Étape 1, semaine du 23 novembre : recherche de références et de techniques. Réalisée.
 - Étape 2, semaine du 30 novembre : écriture des événements, programmation de l'horloge réelle, synchronisation du son et de l'animation, audio mixer, composition sonore. Réalisée.
-- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit, calibration de la quadriphonie à l'école (8 et 9 décembre), mixage, tests, installation et rendu (11 décembre). Réalisée.
+- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit, import des événements dans Unity, mise au point du mode de démonstration, calibrage du son sur les quatre enceintes (8 et 9 décembre). Les tests d'installation complets (disposition finale, siège, spectateurs) n'ont pas pu avoir lieu, l'espace étant occupé par d'autres classes.
 
 
 
@@ -149,34 +148,30 @@ Intégration de différentes sources audio.
 // Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
 
 Comment présenter à un jury un projet dont les événements dépendent de l'heure ? Je prévois un mode de démonstration au clavier qui permet de passer d'un événement à l'autre : est-ce suffisant, ou faut-il aussi montrer le fonctionnement en temps réel ?
-Le niveau d'abstraction de mes sons vous semble-t-il juste ? Certains ne sont plus identifiables et risquent de perdre leur pouvoir d'évocation.
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### 11/12/2026
-- **Ce que j'ai fait :** Présentation orale de cinq minutes, bien passée. [Installation et présentation de l'installation à [qui].]
-- **Problèmes rencontrés :** [à compléter]
+- **Ce que j'ai fait :** Installation du projet. Présentation orale de cinq minutes. [Installation et présentation de l'installation à [qui].]
+- **Problèmes rencontrés :** Connecter en quadriphonie, monter les enceintes, l'ordinateurs, les cables, les claviers à été très laborieux et lourd.
 - **Prochaine étape :** Finaliser le dépôt GitHub.
 
-### 08/12/2026
-- **Ce que j'ai fait :** [à completer]
-- **Problèmes rencontrés :** [à compléter]
-- **Prochaine étape :** [à compléter]
+### 09/12/2026
+- **Ce que j'ai fait :** J'ai fait un second calibrage du son sur les quatre enceintes [ce que j'ai vérifié ou réglé : ordre des canaux, trajectoires, volumes, à compléter]. Je me suis aussi concentrée sur les besoins de l'installation : j'ai continué les croquis commencés le week-end précédent et dressé la liste de mes besoins techniques (enceintes, câbles, rallonges, multiprises, carte son). Nous avons eu l'évaluation de pseudo-code, qui a pris une bonne partie du temps.
+- **Problèmes rencontrés :** RAS
+- **Prochaine étape :** Tester l'installation complète dès qu'un espace sera disponible.
 
 ### 08/12/2026
-- **Ce que j'ai fait :** [Séances de calibration à l'école : ordre des canaux, trajectoires, volumes, tests avec des spectateurs.]
-- **Problèmes rencontrés :** [à compléter]
-- **Prochaine étape :** [à compléter]
-
+- **Ce que j'ai fait :** J'ai réglé mes problèmes de scheduler et de Clock, et importé le script de démonstration qui permet de passer d'un événement à l'autre. J'ai fait un premier calibrage sur les enceintes [ce que j'ai vérifié ou réglé : à compléter]. J'ai avancé sur plusieurs sons et importé dans Unity ceux des moutons, de la conversation et d'autres réalisés le lundi.
+- **Problèmes rencontrés :** [à compléter, ou « RAS »]
+- **Prochaine étape :** Poursuivre le calibrage et préparer l'installation.
 
 ### 07/12/2026
 - **Ce que j'ai fait :**
-J'ai créé et modifié certains effets sonores, j'ai avancé dans ma recherche de références et j'ai amélioré mon repos github.
-- **Problèmes rencontrés :**
-Il était compliqué de se projeté dans un espace 3D quand je n'ai pas accès à un dispositif sonore immersif.
-- **Prochaine étape :**
- Ajouter mes nouveaux effets sonores dans unity, ajouter un code permettant de passer directement d'événement en événement sonore. 
+J'ai créé et modifié certains effets sonores, j'ai avancé dans ma recherche de références et j'ai amélioré mon dépôt GitHub.
+- **Problèmes rencontrés :** Il était compliqué de me projeter dans un espace 3D sans accès à un dispositif sonore immersif. Je n'ai pas pu tester l'installation complète de toute la semaine : l'espace que je voulais utiliser était occupé par les prépas et les premières années.
+- **Prochaine étape :** Ajouter mes nouveaux effets sonores dans Unity et un code permettant de passer directement d'un événement sonore à l'autre.
 
 ### 04/12/2026
 - **Ce que j'ai fait :**
