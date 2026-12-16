@@ -28,9 +28,9 @@
 
 **PRÉSENTATION ET ARGUMENTATION**
 
-Code créatif : programmation en C# sous Unity d'un système qui lit l'horloge de l'ordinateur et déclenche, à heures précises, des sons spatialisés et animés, avec un mode de démonstration au clavier prévu pour le rendu. </br>
+Code créatif : programmation en C# sous Unity d'un système qui lit l'horloge de l'ordinateur et déclenche, à heures précises, des sons spatialisés et animés, avec un mode de démonstration au clavier. </br>
 
-Projet Unity, bandes sonores et fiche versionnés sur GitHub (plus de quarante commits), avec un suivi quotidien dans le journal de bord. [Dépôt complété d'un README et d'un .gitignore pour Unity.]</br>
+Projet Unity, bandes sonores et fiche versionnés sur GitHub (plus de quarante commits), avec un suivi quotidien dans le journal de bord. Dépôt complété d'un README et d'un .gitignore pour Unity.</br>
 
 Interactivité et rendu temps réel : Synchronisation de l'horloge réelle, du son et de l'animation des sources sonores : chaque événement démarre à l'heure programmée. Un mode de démonstration au clavier (N, B, R) permet de passer d'un événement à l'autre ou de revenir à l'heure réelle.</br>
 
@@ -100,14 +100,14 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
+Sujet : Rainy Car Ride, philosophie, processus de création et références (5 minutes). Présentation individuelle le 11/12/2026 . Support : 
 ![lien de la présentation oral](presentation-oral.md)
 
+
 ### Accrochage de rendu
+Rainy Car Ride est présenté sous la forme d'une installation sonore sans écran, sur la mezzanine. Le spectateur s'assoit dans un fauteuil entouré de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit). J'ai choisi la mezzanine pour sa grande baie vitrée : elle rappelle la fenêtre d'une voiture et laisse le regard divaguer. Les fauteuils sont placés en parallèle de la fenêtre, face à un mur majoritairement vide, avec peu de pollution visuelle. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration au clavier permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Je n'ai pas pu tester l'installation complète avant le jour de l'accrochage, l'espace étant occupé par d'autres classes : j'ai travaillé à partir de croquis et de calibrages sur les enceintes.
 
-Je présenterai Rainy Car Ride sous la forme d'une installation sonore sans écran. Un siège est placé au centre de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit), dans une pièce faiblement éclairée. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration au clavier permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Je n'ai pas pu tester l'installation complète dans l'espace d'accrochage, occupé par d'autres classes ; j'ai travaillé à partir de croquis et d'un calibrage sur les enceintes.
-
-
-J'ai choisi de faire mon installation sur la mezzanine afin que le spectateur soit à coté d'une grande baie vitré, rappelant la fenètre d'une voiture sur laquelle il pourrait laisser son regard divaguer. Ainsi j'ai décidé de placé les fauteuils en parallèle de la fenètre et face à un mur majoritairement vide, avec peu de pollution visuelle.
+J'ai choisi de faire mon installation sur la mezzanine afin que le spectateur soit à côté d'une grande baie vitrée, rappelant la fenêtre d'une voiture sur laquelle il pourrait laisser son regard divaguer. Ainsi j'ai décidé de placer les fauteuils en parallèle de la fenêtre et face à un mur majoritairement vide, avec peu de pollution visuelle.
 
 #### Besoins techniques : 
 - 2 multiprises
@@ -115,8 +115,9 @@ J'ai choisi de faire mon installation sur la mezzanine afin que le spectateur so
 - 4 enceintes
 - 4 cables d'enceintes
 - carte son
-- un fauteuil
-- un clavier d'ordinateur pour le mode de démonstration
+- 2 fauteuil
+- 1 ordinateur
+- 1 clavier d'ordinateur pour le mode de démonstration
 ![installation croquis](image/testinstall.jpeg)
 ### Processus de création sonore
 
@@ -129,7 +130,7 @@ Intégration de différentes sources audio.
 
 ![tableau-d'événements](image/2.png)
 
-Évenement sonore de base destiné à être jouer en boucle.
+Évenement sonore de base joué en boucle.
 
 
 
@@ -139,7 +140,7 @@ Intégration de différentes sources audio.
 ### Planning de travail
 - Étape 1, semaine du 23 novembre : recherche de références et de techniques. Réalisée.
 - Étape 2, semaine du 30 novembre : écriture des événements, programmation de l'horloge réelle, synchronisation du son et de l'animation, audio mixer, composition sonore. Réalisée.
-- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit, import des événements dans Unity, mise au point du mode de démonstration, calibrage du son sur les quatre enceintes (8 et 9 décembre). Les tests d'installation complets (disposition finale, siège, spectateurs) n'ont pas pu avoir lieu, l'espace étant occupé par d'autres classes.
+- Étape 3, semaine du 7 décembre : finalisation des sons et de la réinitialisation de minuit, import des événements dans Unity, mise au point du mode de démonstration, calibrage du son sur les quatre enceintes (8 et 9 décembre), installation sur la mezzanine et rendu (11 décembre). L'espace étant occupé par d'autres classes, l'installation complète n'a pas pu être testée avant le jour de l'accrochage.
 
 
 
@@ -153,28 +154,28 @@ Comment présenter à un jury un projet dont les événements dépendent de l'he
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### 11/12/2026
-- **Ce que j'ai fait :** Installation du projet. Présentation orale de cinq minutes. [Installation et présentation de l'installation à [qui].]
-- **Problèmes rencontrés :** Connecter en quadriphonie, monter les enceintes, l'ordinateurs, les cables, les claviers à été très laborieux et lourd.
+- **Ce que j'ai fais :** Installation du projet. Présentation orale de cinq minutes. ![lien pour ma fiche de présentation oral](resentation-oral.md)
+- **Problèmes rencontrés :** Connecter en quadriphonie, puis monter les enceintes, l'ordinateur, les cables et le claviers à été très laborieux et lourd.
 - **Prochaine étape :** Finaliser le dépôt GitHub.
 
 ### 09/12/2026
-- **Ce que j'ai fait :** J'ai fait un second calibrage du son sur les quatre enceintes [ce que j'ai vérifié ou réglé : ordre des canaux, trajectoires, volumes, à compléter]. Je me suis aussi concentrée sur les besoins de l'installation : j'ai continué les croquis commencés le week-end précédent et dressé la liste de mes besoins techniques (enceintes, câbles, rallonges, multiprises, carte son). Nous avons eu l'évaluation de pseudo-code, qui a pris une bonne partie du temps.
+- **Ce que j'ai fais :** J'ai fais un second calibrage du son sur les quatre enceintes. Ce que j'ai réglé : ordre des canaux, trajectoires, volumes. Je me suis aussi concentrée sur les besoins de l'installation : j'ai continué les croquis commencés le week-end précédent et dressé la liste de mes besoins techniques (enceintes, câbles, rallonges, multiprises, carte son). Nous avons eu l'évaluation de pseudo-code, qui a pris une bonne partie du temps.
 - **Problèmes rencontrés :** RAS
 - **Prochaine étape :** Tester l'installation complète dès qu'un espace sera disponible.
 
 ### 08/12/2026
-- **Ce que j'ai fait :** J'ai réglé mes problèmes de scheduler et de Clock, et importé le script de démonstration qui permet de passer d'un événement à l'autre. J'ai fait un premier calibrage sur les enceintes [ce que j'ai vérifié ou réglé : à compléter]. J'ai avancé sur plusieurs sons et importé dans Unity ceux des moutons, de la conversation et d'autres réalisés le lundi.
+- **Ce que j'ai fais :** J'ai réglé mes problèmes de scheduler et de Clock, et importé le script de démonstration qui permet de passer d'un événement à l'autre. J'ai fais un premier calibrage sur les enceintes [ce que j'ai vérifié ou réglé : à compléter]. J'ai avancé sur plusieurs sons et importé dans Unity ceux des moutons, de la conversation et d'autres réalisés le lundi.
 - **Problèmes rencontrés :** [à compléter, ou « RAS »]
 - **Prochaine étape :** Poursuivre le calibrage et préparer l'installation.
 
 ### 07/12/2026
-- **Ce que j'ai fait :**
+- **Ce que j'ai fais :**
 J'ai créé et modifié certains effets sonores, j'ai avancé dans ma recherche de références et j'ai amélioré mon dépôt GitHub.
-- **Problèmes rencontrés :** Il était compliqué de me projeter dans un espace 3D sans accès à un dispositif sonore immersif. Je n'ai pas pu tester l'installation complète de toute la semaine : l'espace que je voulais utiliser était occupé par les prépas et les premières années.
+- **Problèmes rencontrés :** Il était compliqué de me projeter dans un espace 3D sans accès à un dispositif sonore immersif. Je n'ai pas pu tester l'installation complète de toute la semaine : l'espace que je voulais utiliser sera occupé par les prépas et les premières années.
 - **Prochaine étape :** Ajouter mes nouveaux effets sonores dans Unity et un code permettant de passer directement d'un événement sonore à l'autre.
 
 ### 04/12/2026
-- **Ce que j'ai fait :**
+- **Ce que j'ai fais :**
  Suivi avec ma professeure de théorie, qui m'a conseillé d'aller plus loin dans l'abstrait et d'intégrer ma pratique de l'ASMR, avec plusieurs références (Irv Teibel, Phaune Radio, Valentina Tanni). J'ai composé la base sonore, la pluie, la voiture qui double, le papillon et la radio, et commencé la réinitialisation de minuit.
 - **Problèmes rencontrés :**
 Certains sons sont devenus tellement abstraits qu'on ne les identifie plus, ce qui réduit leur pouvoir d'évocation. J'ai aussi l'impression d'être en retard sur ma liste d'événements.
@@ -204,7 +205,7 @@ RAS
 ### 27/11/2026
 
 - **Ce que j'ai fais :**
-  J'ai mis au point la correspondance temps/animation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discuteé de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
+  J'ai mis au point la correspondance temps/animation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discutée de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
 - **Problèmes rencontrés :**
   Je n'aurais peut-être pas de carte son à moi, sauf si je l'achète à temps, il va falloir que je l'emprunte au PAD ou à Elise Voet. 
 - **Prochaine étape :**
