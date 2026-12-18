@@ -119,6 +119,12 @@ Je n'ai pas pu tester l'installation complète avant le jour de l'accrochage, l'
 - 1 ordinateur
 - 1 clavier d'ordinateur pour le mode de démonstration
 ![installation croquis](image/testinstall.jpeg)
+![installation croquis](image/croqui1.jpg)
+![installation croquis](image/croqui2.jpg)
+![installation croquis](image/croqui3.jpg)
+
+
+
 ### Processus de création sonore
 
 Pour créer mes événements sonores, j'utilise deux techniques. La première consiste à chercher des effets sonores dans des banques en ligne (Pixabay, La Sonothèque, etc.) dont la licence permet la réutilisation, puis à les retravailler systématiquement dans Reaper, avec les effets disponibles ou des effets que j'ai installés au préalable. La deuxième consiste à utiliser mon clavier MIDI pour créer des sons à partir d'un sample, d'un effet sonore ou d'un instrument de ma collection. Je me réserve aussi la possibilité d'enregistrer moi-même des sons plus naturels, que je retravaille ensuite dans Reaper.

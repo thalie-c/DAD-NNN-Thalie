@@ -49,6 +49,6 @@ Le spectateur, assis au centre de quatre haut-parleurs, incarne un enfant à l'a
 
 ## Crédits sonores
 
-Sons composés et retravaillés dans Reaper, à partir de banques de sons en ligne [liste à compléter : Pixabay, La Sonothèque, etc., avec leurs licences], de samples joués au clavier MIDI et d'enregistrements personnels.decours.md : fiche pédagogique
+Sons composés et retravaillés dans Reaper, à partir de banques de sons en ligne [liste à compléter : Pixabay, La Sonothèque, etc., avec leurs licences], de samples joués au clavier MIDI et d'enregistrements
 ## Crédits
 Sons composés et retravaillés par moi-même à partir de sources [Pixabay, La Sonothèque, etc., avec leur licence].
