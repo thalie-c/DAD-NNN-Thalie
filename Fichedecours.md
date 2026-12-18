@@ -101,14 +101,15 @@ I Love Bees (2004) : une fiction sonore diffusée à heures précises par des ca
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
 Sujet : Rainy Car Ride, philosophie, processus de création et références (5 minutes). Présentation individuelle le 11/12/2026 . Support : 
-![lien de la présentation oral](presentation-oral.md)
+[Texte de la présentation orale](presentation-oral.md)
 
 
 ### Accrochage de rendu
-Rainy Car Ride est présenté sous la forme d'une installation sonore sans écran, sur la mezzanine. Le spectateur s'assoit dans un fauteuil entouré de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit). J'ai choisi la mezzanine pour sa grande baie vitrée : elle rappelle la fenêtre d'une voiture et laisse le regard divaguer. Les fauteuils sont placés en parallèle de la fenêtre, face à un mur majoritairement vide, avec peu de pollution visuelle. Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration au clavier permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée. Je n'ai pas pu tester l'installation complète avant le jour de l'accrochage, l'espace étant occupé par d'autres classes : j'ai travaillé à partir de croquis et de calibrages sur les enceintes.
+Rainy Car Ride est présenté sous la forme d'une installation sonore sans écran, sur la mezzanine. Deux fauteuils sont placés en parallèle de la grande baie vitrée, face à un mur majoritairement vide, avec peu de pollution visuelle, et entourés de quatre haut-parleurs (avant gauche, avant droit, arrière gauche, arrière droit). J'ai choisi la mezzanine pour cette baie vitrée : elle rappelle la fenêtre d'une voiture et laisse le regard divaguer. Le spectateur s'assoit dans l'un des fauteuils.
 
-J'ai choisi de faire mon installation sur la mezzanine afin que le spectateur soit à côté d'une grande baie vitrée, rappelant la fenêtre d'une voiture sur laquelle il pourrait laisser son regard divaguer. Ainsi j'ai décidé de placer les fauteuils en parallèle de la fenêtre et face à un mur majoritairement vide, avec peu de pollution visuelle.
+Un ordinateur diffuse en continu le programme Unity, relié à une carte son à quatre sorties. Le programme suit l'horloge réelle : à chaque heure programmée, un événement sonore traverse l'espace autour du spectateur, sur un fond permanent de pluie et de moteur. Pour la présentation, un mode de démonstration au clavier permet de passer d'un événement à l'autre. Le spectateur peut rester quelques minutes ou revenir à un autre moment de la journée.
 
+Je n'ai pas pu tester l'installation complète avant le jour de l'accrochage, l'espace étant occupé par d'autres classes : j'ai travaillé à partir de croquis et de calibrages sur les enceintes.
 #### Besoins techniques : 
 - 2 multiprises
 - 2 rallonges
@@ -126,7 +127,7 @@ Pour créer mes événements sonores, j'utilise deux techniques. La première co
 Pour composer le tout, j'utilise Reaper afin de superposer mes sources audio, de retravailler les volumes et d'ajouter des effets. L'installation compte dix sources sonores, combinées en treize événements répartis sur la journée, dont certains se répètent deux fois.
 ![screenshots-1(debutdetravail)](image/1.png)
 
-Intégration de différentes sources audio.
+Intégration de différentes sources audio en début de travail.
 
 ![tableau-d'événements](image/2.png)
 
@@ -154,24 +155,39 @@ Comment présenter à un jury un projet dont les événements dépendent de l'he
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### 11/12/2026
-- **Ce que j'ai fais :** Installation du projet. Présentation orale de cinq minutes. ![lien pour ma fiche de présentation oral](resentation-oral.md)
+- **Ce que j'ai fais :** Installation du projet. Présentation orale de cinq minutes. [Texte de ma présentation orale](presentation-oral.md)
 - **Problèmes rencontrés :** Connecter en quadriphonie, puis monter les enceintes, l'ordinateur, les cables et le claviers à été très laborieux et lourd.
 - **Prochaine étape :** Finaliser le dépôt GitHub.
+- **Captures / liens**
+![image de l'installation](image/monstration2.jpg)
+
+![image de l'installation](image/monstration3.jpg)
+
+![image de l'installation](image/monstration4.jpg)
+
+![image de l'installation](image/monstration5.jpg)
+
+
+![image de l'installation](image/monstration7.jpg)
+
+
+[![installation -Rainy Car Ride](image/monstration6.jpg)](https://youtu.be/jcwJkGBU9LQ)
+Vidéo de l'installation, à cliquer.
 
 ### 09/12/2026
 - **Ce que j'ai fais :** J'ai fais un second calibrage du son sur les quatre enceintes. Ce que j'ai réglé : ordre des canaux, trajectoires, volumes. Je me suis aussi concentrée sur les besoins de l'installation : j'ai continué les croquis commencés le week-end précédent et dressé la liste de mes besoins techniques (enceintes, câbles, rallonges, multiprises, carte son). Nous avons eu l'évaluation de pseudo-code, qui a pris une bonne partie du temps.
-- **Problèmes rencontrés :** RAS
-- **Prochaine étape :** Tester l'installation complète dès qu'un espace sera disponible.
+- **Problèmes rencontrés :** L'espace que je voulais utiliser pour tester l'installation étant toujours occupé par les prépas et les premières années toute la semaine, je n'ai pas pu tester l'installation complète ; j'ai continué à travailler sur des croquis.
+- **Prochaine étape :** Installer le projet sur la mezzanine pour le rendu.
 
 ### 08/12/2026
-- **Ce que j'ai fais :** J'ai réglé mes problèmes de scheduler et de Clock, et importé le script de démonstration qui permet de passer d'un événement à l'autre. J'ai fais un premier calibrage sur les enceintes [ce que j'ai vérifié ou réglé : à compléter]. J'ai avancé sur plusieurs sons et importé dans Unity ceux des moutons, de la conversation et d'autres réalisés le lundi.
-- **Problèmes rencontrés :** [à compléter, ou « RAS »]
+- **Ce que j'ai fais :** J'ai réglé mes problèmes de scheduler et de Clock, et importé le script de démonstration qui permet de passer d'un événement à l'autre. J'ai fais un premier calibrage sur les enceintes. J'ai avancé sur plusieurs sons et importé dans Unity ceux des moutons, de la conversation et d'autres réalisés le lundi.
+- **Problèmes rencontrés :** RAS
 - **Prochaine étape :** Poursuivre le calibrage et préparer l'installation.
 
 ### 07/12/2026
 - **Ce que j'ai fais :**
 J'ai créé et modifié certains effets sonores, j'ai avancé dans ma recherche de références et j'ai amélioré mon dépôt GitHub.
-- **Problèmes rencontrés :** Il était compliqué de me projeter dans un espace 3D sans accès à un dispositif sonore immersif. Je n'ai pas pu tester l'installation complète de toute la semaine : l'espace que je voulais utiliser sera occupé par les prépas et les premières années.
+- **Problèmes rencontrés :** Il était compliqué de me projeter dans un espace 3D sans accès à un dispositif sonore immersif.
 - **Prochaine étape :** Ajouter mes nouveaux effets sonores dans Unity et un code permettant de passer directement d'un événement sonore à l'autre.
 
 ### 04/12/2026
