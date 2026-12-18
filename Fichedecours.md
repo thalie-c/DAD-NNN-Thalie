@@ -61,9 +61,8 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 
 ## Parti pris
 - L'écoute réduite, théorisée par Pierre Schaeffer dans son "Traité des objets musicaux" de 1966, consiste à écouter un son pour lui-même, en mettant de côté sa cause (sa source) et son sens (ce qu'il signifie). Cette démarche permet d'isoler ce que Schaeffer appelle l'objet sonore.
-- Le choix de renoncer à la voix enregistrée est un parti pris artistique avant d'être une contrainte de production. Dans l'audiovisuel, la voix occupe presque toujours le centre : Michel Chion parle de « vococentrisme » pour décrire cette hiérarchie qui relègue le reste du son au rang de décor. En laissant le récit passer par les bruits, les textures et la musique, Rainy Car Ride renverse cette hiérarchie et demande au joueur une écoute attentive au son lui-même plutôt qu'à son sens. Ce choix s'accorde aussi au point de vue du projet : un enfant à l'arrière d'une voiture ne comprend pas tout ce que disent les adultes, il en perçoit surtout le ton, le rythme, l'inquiétude. Les voix peuvent exister comme matière sonore, sans mots intelligibles, et le récit se construit alors dans l'espace laissé à l'imagination du joueur.
+- Le choix de renoncer à la voix enregistrée est un parti pris artistique avant d'être une contrainte de production. Dans l'audiovisuel, la voix occupe presque toujours le centre : Michel Chion parle de "vococentrisme" pour décrire cette hiérarchie qui relègue le reste du son au rang de décor. En laissant le récit passer par les bruits, les textures et la musique, Rainy Car Ride renverse cette hiérarchie et demande au joueur une écoute attentive au son lui-même plutôt qu'à son sens. Ce choix s'accorde aussi au point de vue du projet : un enfant à l'arrière d'une voiture ne comprend pas tout ce que disent les adultes, il en perçoit surtout le ton, le rythme, l'inquiétude. Les voix peuvent exister comme matière sonore, sans mots intelligibles, et le récit se construit alors dans l'espace laissé à l'imagination du joueur.
 - L'ASMR, que je pratique et que j'ai étudiée, irrigue Rainy Car Ride par ses matériaux (sons doux, répétitifs, rapprochés) et par sa fonction : la voiture devient une capsule où le son enveloppe l'enfant comme un cocon, entre peur et protection. Le jeu suit un glissement du réalisme vers l'onirisme à mesure que la nuit approche, et la boucle de minuit rejoue celle du sommeil. À rebours de l'économie de l'attention, le projet demande une écoute lente et sans informations à retenir.
-- Pour que la parole reste présente sans être intelligible, je m'appuie sur le masquage : un bruit large bande recouvre les fréquences de la voix, et il ne reste de la conversation des parents que son rythme et son ton. Cette idée prolonge les Environments d'Irv Teibel, où le bruit blanc naturel était proposé pour apaiser.
  
 
 #### Outils et techniques
@@ -76,13 +75,13 @@ Parallèlement l’idée du temps réel et des événements disponibles seulemen
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** \
-Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'« écoute réduite » de Pierre Schaeffer. Le temps réel ajoute une exigence de présence : les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite.</br> Cette rareté fait de l'attente une matière narrative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal à l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Le projet se situe ainsi entre jeu vidéo, installation sonore et fiction radiophonique. 
+Rainy Car Ride interroge la place du son dans l'art actuel, où il reste souvent subordonné à l'image. En faisant de l'écoute l'unique accès au récit, le projet déplace l'attention : le spectateur, assis au centre de quatre haut-parleurs, se retrouve dans l'habitacle d'une voiture dont il perçoit le paysage sonore (R. Murray Schafer) sans en identifier les sources, selon une écoute proche de l'"écoute réduite" de Pierre Schaeffer. Le temps réel ajoute une exigence de présence : les événements n'existent qu'à certaines heures, et nul ne peut tout entendre en une seule visite.</br> Cette rareté fait de l'attente une matière narrative, à l'opposé d'une consommation immédiate des contenus. Enfin, le point de vue d'un enfant qui s'ennuie justifie le glissement du banal à l'absurde, et la boucle quotidienne donne à entendre un temps qui s'étire. Le projet se situe ainsi entre jeu vidéo, installation sonore et fiction radiophonique. 
 
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
   - Théorie du son</br>
 R. Murray Schafer, Le Paysage sonore (1977) : le vocabulaire des sons de fond et des signaux, qui me sert à décrire l'habitacle comme un paysage sonore. </br>
-Pierre Schaeffer, Traité des objets musicaux (1966) : l'« écoute réduite », qui fonde mon choix d'un récit sans voix intelligible. </br>
-Michel Chion, L'Audio-vision (1990) : la notion de « vococentrisme », que mon projet cherche à renverser. </br>
+Pierre Schaeffer, Traité des objets musicaux (1966) : l'"écoute réduite", qui fonde mon choix d'un récit sans voix intelligible. </br>
+Michel Chion, L'Audio-vision (1990) : la notion de "vococentrisme", que mon projet cherche à renverser. </br>
   - Art sonore et temps réel</br>
 Janet Cardiff, The Missing Voice (Case Study B) (1999) : un récit sonore qui se superpose à l'espace réel du spectateur. </br>
 Luc Ferrari, Presque rien n°1, le lever du jour au bord de la mer (1970) : un paysage sonore qui raconte sans paroles. </br>
@@ -214,14 +213,14 @@ RAS
 - **Ce que j'ai fais :**
   J'ai composé 2 autres événements sonores longs. J'ai mis au point une distinction entre le bruit de fond permanent, le bruit de fond temporaire superposé et le bruit ponctuel court. J'ai aussi modifié le github en le corrigeant et en ajoutant des précisions sur l'accrochage, la description du projet, la présentation, les références... En fin de journée j'ai installé les enceintes et avec Robin on a commencé à comprendre comment la spatialisation fonctionnait.
 - **Problèmes rencontrés :**
-  La spatialisation c'est compliqué à prendre en main, je me pose aussi la question de comment faire la monstration du projet. Les événements sonores ont un niveau de volume trop faible.
+  La spatialisation c'est compliqué à prendre en main, je me pose aussi la question de comment faire la démonstration du projet. Les événements sonores ont un niveau de volume trop faible.
 - **Prochaine étape :**
    Continuer à composer le reste de mes événements sonores.
 
 ### 27/11/2026
 
 - **Ce que j'ai fais :**
-  J'ai mis au point la correspondance temps/animation/son, fais des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discutée de mes besoins physiques en termes de hauts parleur et carte son avec Robin.
+  J'ai mis au point la correspondance temps/animation/son, fait des tests pour vérifier si les superpositions de sons sont possible et que si on lance le jeu en cours d'événement ce dernier joue correctement. J'ai aussi commencé à composer ma bande sonore de base. j'ai appris à associer mon projet Unity à mon GitHub. Et j'ai discutée de mes besoins physiques en termes de haut-parleurs et carte son avec Robin.
 - **Problèmes rencontrés :**
   Je n'aurais peut-être pas de carte son à moi, sauf si je l'achète à temps, il va falloir que je l'emprunte au PAD ou à Elise Voet. 
 - **Prochaine étape :**
@@ -242,9 +241,9 @@ RAS
 ### 25/11/2026
 
 - **Ce que j'ai fais :**
-  J'ai expérimenter sur unity et j'ai créer la base de mon programme. J'ai réussi à intégré l'horloge réel et la base de mon planning d'événement sonore. J'ai aussi pu travailler avec l'animation de mes sources sonores.
+  J'ai expérimenté sur unity et j'ai créé la base de mon programme. J'ai réussi à intégrer l'horloge réel et la base de mon planning d'événement sonore. J'ai aussi pu travailler avec l'animation de mes sources sonores.
 - **Problèmes rencontrés :**
-  Après disscussion avec Robin, j'ai réalisé qu'une installation spatiale avec 4 haut parleur disposé autour d'un siege pourrait aussi bien fonctionner, et on se détacherait totalement d'un écran. Robin m'a assuré que la spatialisation peut toujours se faire par unity et sortir en quadriphonie. J'ai eu du mal a coordonner les événements sonores dans le temps avec l'espace, mes événements sortait de l'espace entendable par le joueur avant que l'heure correcte arrive. Surtout que je ne comprennait pas l'unité de mesure des animations, je l'ai donc changée pour des secondes. 
+  Après discussion avec Robin, j'ai réalisé qu'une installation spatiale avec 4 haut-parleurs disposé autour d'un siège pourrait aussi bien fonctionner, et on se détacherait totalement d'un écran. Robin m'a assuré que la spatialisation peut toujours se faire par unity et sortir en quadriphonie. J'ai eu du mal a coordonner les événements sonores dans le temps avec l'espace, mes événements sortait de l'espace entendable par le joueur avant que l'heure correcte arrive. Surtout que je ne comprennait pas l'unité de mesure des animations, je l'ai donc changée pour des secondes. 
 - **Prochaine étape :**
   Je vais devoir modifier mon script afin que l'animation soit coordonner avec le son et le temps réel. Et commencer à établir une liste d'événements sonores qui pourrait intervenir dans la scène.
 
